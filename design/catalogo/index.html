@@ -50,6 +50,14 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1
 .foto-portada{aspect-ratio:16/9;overflow:hidden;background:#2C303A}
 .foto-portada img{height:100%;object-fit:cover;object-position:center 55%}
 @media(max-width:700px){.foto-portada{aspect-ratio:4/3}}
+.ver{display:inline-block;margin-top:32px;font:500 16px/1 Poppins;text-decoration:none;padding:14px 0;border-bottom:2px solid var(--ink)}
+@media(min-width:960px){
+  .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:min(calc(100vh - 68px),820px)}
+  .hero .portada{margin:0;max-width:none;align-self:center;padding-inline:max(var(--m),calc((100vw - 1240px)/2 + var(--m))) 48px}
+  .hero .portada h1{font-size:clamp(48px,5.4vw,88px)}
+  .hero .foto-portada{aspect-ratio:auto;height:100%}
+  .hero .foto-portada img{object-position:40% center}
+}
 
 /* Filtros */
 .filtros{display:flex;flex-wrap:wrap;gap:4px 28px;padding:40px 0 8px}
@@ -142,11 +150,14 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
 </header>
 
 <main>
+  <div class="hero">
   <section class="wrap portada">
     <h1>Coffee gear accesible para todos.</h1>
     <p>Equipo para preparar mejor café en casa. Elige, revisa la ficha y pídelo por WhatsApp. Envíos a todo Ecuador.</p>
+    <a class="ver" href="#productos">Ver productos ↓</a>
   </section>
   <div class="foto-portada"><img src="img/portada.jpg" alt="Estación de espresso con portafiltro de mango de madera, tamper y accesorios sobre una mesa de madera"></div>
+  </div>
 
   <section class="wrap" id="productos">
     <nav class="filtros" aria-label="Categorías"></nav>
