@@ -76,7 +76,8 @@ Sin degradados. El azul tinta solo marca cifras y acciones; nunca fondos.
   originales de `brand/fotos/` (1333×2000, 2:3; el recorte 4:5 deja 334 px de juego vertical).
 - Qué sale de las fotos originales (medido):
   - **knockbox-2…6**: producto en la mitad superior y madera limpia debajo. Texto carbón
-    sobre la madera: mediana 5,7:1 y 4,3:1 en la veta más oscura (`knockbox-5`, pieza 1).
+    sobre la madera: mediana 5,3:1 y 4,1:1 en la veta más oscura (`knockbox-5`, pieza 1).
+    Composición centrada: producto y texto sobre el mismo eje, el grupo centrado en vertical.
   - **kit-espresso-piezas**: madera más clara (~7:1), pero las piezas están repartidas;
     el texto tiene que ir en el tercio inferior, por encima del borde oscuro de la mesa.
   - **estacion-espresso-1/2**: buena madera al centro (~6,8:1); la franja inferior es el
