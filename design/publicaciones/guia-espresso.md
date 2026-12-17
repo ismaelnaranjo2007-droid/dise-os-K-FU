@@ -16,15 +16,7 @@ Accesorios (nombres confirmados): WDT de agujas, distribuidor, anillo dosificado
 para la pastilla, aguja para latte art, brocha, tamper y la estación donde se guarda todo.
 
 ## Texto de la publicación
-Todo lo que necesitas para armar una buena pastilla de espresso, en un solo kit.
-
-WDT de agujas, distribuidor, anillo dosificador, malla, aguja para latte art, brocha,
-tamper y la estación para tener cada pieza en su lugar. Desliza para ver para qué sirve
-cada uno →
-
-¿Te falta alguna pieza? Escríbenos por WhatsApp, el link está en nuestro perfil.
-
-#espresso #cafedeespecialidad #baristaencasa #cafeecuador #kafucoffeegear
+Versión final en `kit-espresso-listo/descripcion.txt` (imágenes 1–4 en el orden del carrusel, en la misma carpeta).
 
 ## Pendiente de confirmar
 - Que todas las piezas estén en el catálogo (lo afirma la lámina 4).
