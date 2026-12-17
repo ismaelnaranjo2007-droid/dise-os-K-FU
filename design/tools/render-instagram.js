@@ -25,7 +25,7 @@ const svg = (n) => fs.readFileSync(path.join(raiz, 'brand/logo', `kafu-${n}-reco
     fs.mkdirSync(salida, { recursive: true });
     const ids = await pagina.$$eval('section.frame[id]', (s) => s.map((e) => e.id));
     for (const id of ids) {
-      await pagina.locator('#' + id).screenshot({ path: path.join(salida, id + '.png') });
+      await pagina.locator(`[id="${id}"]`).screenshot({ path: path.join(salida, id + '.png') });
     }
     console.log(`${ids.length} piezas en ${path.relative(raiz, salida)}`);
   } finally {

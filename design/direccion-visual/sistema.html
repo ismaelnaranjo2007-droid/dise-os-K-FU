@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Kafu — Sistema de Instagram: foto directa + lámina de diseño</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  /*
+    Reglas del sistema (ver PRODUCT.md):
+    - Lámina de foto: foto a sangre, texto directo sobre una zona de alto contraste.
+      Sin recuadros sobre la foto, sin fotos dentro de marcos.
+    - Lámina de diseño: sin foto. Ficha técnica sobre blanco con cuadrícula.
+    - Formato 1080 × 1350; texto dentro de x = 60…1020 (recorte 3:4 de la cuadrícula del perfil).
+  */
+  :root { --carbon: #2C303A; --blanco: #FFFFFF; --tinta: #2142C4; --linea: #E4E6EC; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #d9d9d6; padding: 60px; font-family: Poppins, sans-serif; color: var(--carbon); }
+  .fila { display: flex; gap: 60px; margin-bottom: 60px; }
+  .frame { width: 1080px; height: 1350px; position: relative; overflow: hidden; flex: none; }
+  .logo svg { display: block; width: 100%; height: auto; }
+  .num { font-variant-numeric: tabular-nums; }
+  .ejemplo { font: 500 20px/1 "Geist Mono", monospace; letter-spacing: .06em; text-transform: uppercase; }
+
+  /* ---------- Lámina de foto ---------- */
+  .foto-lam { background: var(--carbon); }
+  .foto-lam > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .foto-lam .logo { position: absolute; width: 160px; }
+  .foto-lam h1 { position: absolute; font: 600 120px/0.95 Poppins; letter-spacing: -0.04em; }
+  .foto-lam .bajada { position: absolute; font: 500 30px/1.3 Poppins; }
+  .claro { color: var(--blanco); }
+  .oscuro { color: var(--carbon); }
+
+  /* ---------- Lámina de diseño ---------- */
+  .dis { background: var(--blanco); }
+  .dis .grid { position: absolute; inset: 0;
+    background-image: linear-gradient(var(--linea) 1px, transparent 1px), linear-gradient(90deg, var(--linea) 1px, transparent 1px);
+    background-size: 54px 54px; background-position: -1px -1px; }
+  .dis .pie { position: absolute; left: 108px; right: 108px; bottom: 64px; display: flex; justify-content: space-between; align-items: end; }
+  .dis .pie p { font: 500 26px/1 Poppins; }
+  .dis .pie p b { color: var(--tinta); font-weight: 600; }
+  .dis .pie .logo { width: 170px; }
+
+  /* Ficha de producto */
+  .dis .nombre { position: absolute; left: 108px; top: 120px; font: 600 118px/0.98 Poppins; letter-spacing: -0.04em; }
+  .dis .que { position: absolute; left: 108px; top: 268px; font: 400 32px/1.35 Poppins; opacity: .7; max-width: 760px; }
+  .dis .ficha { position: absolute; left: 108px; right: 108px; top: 470px; font: 400 30px/1 "Geist Mono"; }
+  .dis .ficha div { display: flex; justify-content: space-between; padding: 24px 0; border-top: 2px solid var(--carbon); }
+  .dis .ficha div:last-child { border-bottom: 2px solid var(--carbon); }
+  .dis .ficha span:first-child { opacity: .6; }
+  .dis .precio { position: absolute; left: 108px; top: 840px; color: var(--tinta); }
+  .dis .precio b { display: block; font: 600 180px/1 Poppins; letter-spacing: -0.05em; margin-bottom: 16px; }
+
+  /* Guía */
+  .dis .titulo { position: absolute; left: 108px; top: 120px; font: 600 118px/0.98 Poppins; letter-spacing: -0.04em; }
+  .dis .titulo em { font-style: normal; color: var(--tinta); }
+  .dis .datos { position: absolute; left: 108px; right: 108px; top: 440px; display: grid; grid-template-columns: repeat(4, 1fr); border-top: 3px solid var(--carbon); }
+  .dis .datos div { padding: 24px 0 0; }
+  .dis .datos b { display: block; font: 500 64px/1 "Geist Mono"; letter-spacing: -0.04em; margin-bottom: 12px; }
+  .dis .datos b small { font: 500 30px/1 Poppins; letter-spacing: 0; margin-left: 6px; }
+  .dis .datos span { font: 400 22px/1.3 Poppins; opacity: .65; }
+  .dis .linea-t { position: absolute; left: 108px; right: 108px; top: 690px; height: 300px; }
+  .dis .linea-t .eje { position: absolute; left: 0; right: 0; top: 150px; height: 3px; background: var(--carbon); }
+  .dis .linea-t .marca { position: absolute; transform: translateX(-50%); text-align: center; width: 220px; }
+  .dis .linea-t .marca.arriba { bottom: 175px; }
+  .dis .linea-t .marca.abajo { top: 185px; }
+  .dis .linea-t .marca b { display: block; font: 500 44px/1 "Geist Mono"; color: var(--tinta); margin-bottom: 8px; }
+  .dis .linea-t .marca.ini { transform: none; text-align: left; }
+  .dis .linea-t .marca.fin { transform: translateX(-100%); text-align: right; }
+  .dis .linea-t .marca span { font: 400 22px/1.3 Poppins; }
+  .dis .linea-t .punto { position: absolute; top: 139px; width: 25px; height: 25px; border-radius: 50%; background: var(--tinta); transform: translateX(-50%); }
+</style>
+</head>
+<body>
+
+<!-- Carrusel de producto: 1) foto  2) ficha -->
+<div class="fila">
+  <section class="frame foto-lam" id="1-producto-foto">
+    <img src="../../brand/referencias/fotos-recortadas/chemex-bascula.png" alt="Chemex sobre báscula">
+    <!-- franja superior de pasto: texto blanco; mesa clara abajo a la derecha: logo carbón -->
+    <h1 class="claro" style="left:72px; top:56px; font-size:100px;">Chemex</h1>
+    <p class="bajada claro" style="right:72px; top:96px; text-align:right;">Desliza para ver precio →</p>
+    <div class="logo oscuro" style="right:72px; bottom:56px;">{{LOGO_COMPLETO}}</div>
+  </section>
+
+  <section class="frame dis" id="2-producto-ficha">
+    <div class="grid"></div>
+    <div class="nombre">Chemex</div>
+    <p class="que">Para preparar café filtrado, de una a varias tazas.</p>
+    <div class="ficha num">
+      <div><span>Material</span><span>Vidrio</span></div>
+      <div><span>Collar</span><span>Madera con cordón de cuero</span></div>
+      <div><span>Capacidad</span><span>— dato de ejemplo</span></div>
+    </div>
+    <div class="precio num"><b>$00.00</b><span class="ejemplo">precio de ejemplo</span></div>
+    <div class="pie"><p>Pídelo por <b>WhatsApp</b> · envíos a todo Ecuador</p><div class="logo">{{LOGO_COMPLETO}}</div></div>
+  </section>
+</div>
+
+<!-- Llegada (foto) y guía (diseño) -->
+<div class="fila">
+  <section class="frame foto-lam" id="3-llegada-foto">
+    <img src="../../brand/referencias/fotos-recortadas/tetera-estufa.png" alt="Tetera cuello de cisne sobre mesa clara">
+    <!-- logo blanco sobre el pasto; texto carbón sobre la mesa clara inferior -->
+    <div class="logo claro" style="left:72px; top:80px;">{{LOGO_COMPLETO}}</div>
+    <h1 class="oscuro" style="left:72px; top:1010px; font-size:104px;">Llegó</h1>
+    <p class="bajada oscuro" style="left:76px; top:1124px;">Tetera cuello de cisne para estufa<br>Escríbenos por WhatsApp</p>
+  </section>
+
+  <section class="frame dis" id="4-guia">
+    <div class="grid"></div>
+    <div class="titulo">Tu V60<br>en <em>3 minutos</em></div>
+    <div class="datos num">
+      <div><b>15<small>g</small></b><span>café, molienda<br>media-fina</span></div>
+      <div><b>250<small>g</small></b><span>agua</span></div>
+      <div><b>93<small>°C</small></b><span>temperatura</span></div>
+      <div><b>1:16</b><span>proporción</span></div>
+    </div>
+    <div class="linea-t num">
+      <div class="eje"></div>
+      <div class="punto" style="left:0%"></div>
+      <div class="punto" style="left:25%"></div>
+      <div class="punto" style="left:50%"></div>
+      <div class="punto" style="left:100%"></div>
+      <div class="marca arriba ini" style="left:0%"><b>0:00</b><span>Bloom 45 g</span></div>
+      <div class="marca abajo"  style="left:25%"><b>0:45</b><span>Hasta 150 g</span></div>
+      <div class="marca arriba" style="left:50%"><b>1:30</b><span>Hasta 250 g</span></div>
+      <div class="marca abajo fin" style="left:100%"><b>3:00</b><span>Listo</span></div>
+    </div>
+    <div class="pie"><p>Desliza para la receta completa →</p><div class="logo">{{LOGO_COMPLETO}}</div></div>
+  </section>
+</div>
+
+</body>
+</html>

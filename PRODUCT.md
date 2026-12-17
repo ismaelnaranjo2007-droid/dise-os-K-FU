@@ -69,6 +69,12 @@ Priority post types:
 2. Brewing guides: educational carousels (recipes, grind, ratios, common mistakes).
 3. Arrivals and stock: new products, restocks, bundles.
 
+Layout rule (binding, set by the brand owner):
+- Never put text inside a box, card or panel laid over a photo.
+- Never put a photo inside a box, frame or rounded card.
+- Text goes either directly on a high-contrast area of the full-bleed photo, or on a
+  separate design-only slide with no photo.
+
 Anti-goals (binding):
 - No AI-generated images. Only real product photography.
 - No gradients in graphics.
