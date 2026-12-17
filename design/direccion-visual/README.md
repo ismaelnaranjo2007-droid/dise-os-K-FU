@@ -32,7 +32,8 @@ que no cumpla:
 | Zona segura del texto | x 60…1020, y 60…1290 |
 
 En las láminas de foto, el producto se declara en la sección con
-`data-producto="x1,y1,x2,y2; …"`: un rectángulo por cada parte (sorbete, vaso, báscula).
+`data-producto="x1,y1,x2,y2; …"`: un rectángulo por cada parte del producto (cuerpo, base,
+perillas…), medido en la pieza ya recortada.
 Los bloques de texto llevan la clase `bloque`.
 
 Además, de forma manual: el texto se apoya en una zona lisa (pared, pasto, mesa), sin hojas
@@ -71,8 +72,19 @@ Sin degradados. El azul tinta solo marca cifras y acciones; nunca fondos.
   En la foto del vaso la pared es gris medio y ninguna posición ni color supera ~4.7:1 de
   contraste mediano; una pared clara con texto carbón llega a ~8.5:1 (medido en la foto de
   la tetera).
-- Las capturas del feed actual no sirven para publicar: están recortadas al ras (la báscula
-  del vaso queda a 14 px del borde inferior). Hacen falta los archivos originales.
+- Las capturas del feed actual no sirven para publicar: están recortadas al ras. Usar los
+  originales de `brand/fotos/` (1333×2000, 2:3; el recorte 4:5 deja 334 px de juego vertical).
+- Qué sale de las fotos originales (medido):
+  - **knockbox-2…6**: producto en la mitad superior y madera limpia debajo. Texto carbón
+    sobre la madera: mediana 5,7:1 y 4,3:1 en la veta más oscura (`knockbox-5`, pieza 1).
+  - **kit-espresso-piezas**: madera más clara (~7:1), pero las piezas están repartidas;
+    el texto tiene que ir en el tercio inferior, por encima del borde oscuro de la mesa.
+  - **estacion-espresso-1/2**: buena madera al centro (~6,8:1); la franja inferior es el
+    canto oscuro de la mesa (no va texto ahí).
+  - **tetera-electrica-1…4** y **moka-1…3**: el producto llena la foto. Van **sin texto**,
+    como segunda lámina, y el texto en la lámina de diseño.
+  - **portafiltro-1** (mango cortado por el borde) y **portafiltro-3** (con mano): no sirven
+    como foto principal con texto.
 - Mantener el estilo que ya funciona: equipo negro sobre madera cálida o al aire libre.
 - Texto dentro de x = 60…1020 px: la cuadrícula del perfil recorta el post 4:5 a 3:4.
 - Nunca imágenes generadas con IA.
