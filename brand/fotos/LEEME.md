@@ -6,3 +6,11 @@ Fotos entregadas (1333×2000 cada una), sobre mesa de madera con helechos y flor
 moka-1…3, knockbox-1…6, tetera-electrica-1…4, estacion-espresso-1/2,
 estacion-espresso-vacia, kit-espresso-piezas, portafiltro-1…3.
 Qué sirve para láminas con texto y qué no: `design/direccion-visual/README.md`.
+
+Segunda entrega (2026-12-17, mismas condiciones, 1333×2000 salvo `set-barra-2` 2000×1333):
+vaso-montana-1, taza-doble-pared-1, vaso-bambu-sorbete-1, prensa-francesa-1,
+vaso-doble-pared-1, distribuidor-1, estacion-compacta-1, dripper-conico-1,
+cafetera-filtro-acero-1, cafetera-collar-negro-1/2, servidor-vidrio-1, tetera-estufa-1,
+set-barra-1/2, filtro-papel-conico-1, filtro-papel-cuadrado-1, knockbox-cajon-1,
+frasco-hermetico-1 y por-identificar-blanco-1 (producto sin confirmar).
+Los nombres son provisionales hasta que la marca los confirme.
