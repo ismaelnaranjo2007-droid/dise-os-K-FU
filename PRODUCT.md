@@ -54,6 +54,18 @@ delivery, warranty]_
 - Price list: exists. _[to be added to the repo]_
 - No customer reviews or testimonials available: do not fabricate them.
 
+## Instagram Content System (confirmed)
+Priority post types:
+1. Product + price: real product photo, price in USD, call to write on WhatsApp.
+2. Brewing guides: educational carousels (recipes, grind, ratios, common mistakes).
+3. Arrivals and stock: new products, restocks, bundles.
+
+Anti-goals (binding):
+- No AI-generated images. Only real product photography.
+- No gradients in graphics.
+- No "cheap" vocabulary (e.g. "barato", "ganga", "remate"): talk about value, not low price.
+- No exaggerated product descriptions: state real specs plainly.
+
 ## Product Principles
 1. Accessible specialty coffee: show that good coffee at home doesn't require expensive gear.
 2. Teach before selling: each piece should help the brewer improve, then show the product.
