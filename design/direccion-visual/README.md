@@ -66,6 +66,11 @@ Sin degradados. El azul tinta solo marca cifras y acciones; nunca fondos.
   máximo unos dos tercios del alto, con aire en los cuatro lados.
 - Dejar **una zona lisa** (pared, pasto, mesa) de al menos un tercio de la foto para el
   texto, sin hojas ni objetos.
+- Esa zona debe ser **claramente oscura o claramente clara**, nunca gris medio: una pared
+  oscura o sombra profunda para texto blanco, o una mesa o pared clara para texto carbón.
+  En la foto del vaso la pared es gris medio y ninguna posición ni color supera ~4.7:1 de
+  contraste mediano; una pared clara con texto carbón llega a ~8.5:1 (medido en la foto de
+  la tetera).
 - Las capturas del feed actual no sirven para publicar: están recortadas al ras (la báscula
   del vaso queda a 14 px del borde inferior). Hacen falta los archivos originales.
 - Mantener el estilo que ya funciona: equipo negro sobre madera cálida o al aire libre.
