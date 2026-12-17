@@ -208,6 +208,14 @@ Lista numerada para guías: número en Geist Mono 44px azul tinta, verbo en Popp
 40px y una línea de 26px en gris de apoyo; filas separadas por líneas de 2px en carbón,
 30px de relleno vertical. Hasta 4 pasos por lámina.
 
+### Líneas guía
+Para señalar piezas de una foto sin poner texto sobre ella: líneas de 3px en carbón con un
+punto de 7px de radio en la pieza, trazadas sobre la madera sin cruzar ningún producto.
+Salen por el borde derecho y la lámina de diseño siguiente las recibe a la misma altura,
+de modo que al deslizar se ven continuas; ahí terminan en otro punto con el nombre
+(Poppins 600 34px) y una descripción corta (24px, gris de apoyo). Solo tramos horizontales
+y verticales.
+
 ### Llamado a WhatsApp
 "Pídelo por **WhatsApp**" o "Escríbenos por **WhatsApp**", label 26px; solo "WhatsApp" en
 azul tinta 600.

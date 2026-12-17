@@ -70,12 +70,21 @@
   .dis .pasos b { font: 500 44px/1 "Geist Mono"; color: var(--tinta); }
   .dis .pasos strong { display: block; font: 600 40px/1.1 Poppins; margin-bottom: 8px; }
   .dis .pasos span { font: 400 26px/1.35 Poppins; color: var(--suave); }
+
+  /* ---------- Líneas guía (continúan de la foto a la lámina siguiente) ---------- */
+  .guias { position: absolute; inset: 0; width: 1080px; height: 1350px; pointer-events: none; }
+  .guias polyline { fill: none; stroke: var(--carbon); stroke-width: 3; }
+  .guias circle { fill: var(--carbon); }
+  .dis .etiqueta { left: 212px; }
+  .dis .etiqueta strong { display: block; font: 600 34px/1 Poppins; margin-bottom: 8px; }
+  .dis .etiqueta span { font: 400 24px/1.3 Poppins; color: var(--suave); }
 </style>
 
 </head>
 <body>
 <!-- Carrusel de guía (sistema de DESIGN.md): 1 portada con receta, 2 foto de las piezas,
-     3 pasos de la pastilla, 4 foto de la estación, 5 tiempo y ajuste, 6 cierre. -->
+     3 accesorios del kit (las líneas
+     guía siguen desde la foto), 4 pasos de la pastilla, 5 foto de la estación, 6 tiempo y ajuste, 7 cierre. -->
 <div class="fila">
   <section class="frame dis" id="1-portada">
     <div class="abs bloque grande">Prepara tu<br><em>espresso</em></div>
@@ -90,19 +99,36 @@
   </section>
 
   <!-- kit-espresso-piezas.jpg a ancho completo, desplazada 334 px (abajo del todo).
-       Piezas: x 231…842, y 200…881. Texto carbón sobre la madera, encima del canto de la mesa. -->
-  <section class="frame foto-lam" id="2-piezas" data-producto="225,194,848,887">
-    <img src="../../brand/fotos/kit-espresso-piezas.jpg" alt="Tamper, distribuidor, anillo dosificador, aguja, brocha y malla sobre la mesa" style="object-position: center 100%;">
-    <h1 class="abs bloque" style="left:108px; top:960px; color:var(--carbon); font-size:104px;">Las piezas</h1>
+       Piezas en la pieza: tamper 231…401 × 317…604, WDT 450…579 × 211…551, distribuidor 640…802 × 353…507,
+       anillo 650…840 × 523…657, brocha 255…425 × 592…884, aguja 490…579 × 580…807, malla 621…792 × 705…803.
+       Las líneas guía van por la madera sin cruzar piezas y salen por el borde derecho a las alturas
+       318, 434, 590, 754, 900, 960 y 1040: la lámina 3 las recibe a esas mismas alturas. -->
+  <section class="frame foto-lam" id="2-piezas" data-producto="225,205,846,890">
+    <img src="../../brand/fotos/kit-espresso-piezas.jpg" alt="Tamper, removedor WDT, distribuidor, anillo dosificador, brocha, aguja y malla sobre la mesa" style="object-position: center 100%;">
+    <svg class="guias" viewBox="0 0 1080 1350"><polyline points="578,318 1080,318"/><circle cx="578" cy="318" r="7"/><polyline points="812,434 1080,434"/><circle cx="812" cy="434" r="7"/><polyline points="852,590 1080,590"/><circle cx="852" cy="590" r="7"/><polyline points="804,754 1080,754"/><circle cx="804" cy="754" r="7"/><polyline points="502,822 502,900 1080,900"/><circle cx="502" cy="822" r="7"/><polyline points="271,900 271,960 1080,960"/><circle cx="271" cy="900" r="7"/><polyline points="214,548 214,1040 1080,1040"/><circle cx="214" cy="548" r="7"/></svg>
+  </section>
+
+  <!-- Continuación: las líneas entran por el borde izquierdo a la misma altura con que salieron,
+       siguen rectas (o doblan donde dos etiquetas no caben a la misma altura) y terminan en el nombre de cada accesorio. -->
+  <section class="frame dis" id="3-kit">
+    <div class="abs bloque grande" style="font-size:72px;">Qué incluye el kit</div>
+    <svg class="guias" viewBox="0 0 1080 1350"><polyline points="0,318 180,318"/><circle cx="180" cy="318" r="7"/><polyline points="0,434 180,434"/><circle cx="180" cy="434" r="7"/><polyline points="0,590 180,590"/><circle cx="180" cy="590" r="7"/><polyline points="0,754 180,754"/><circle cx="180" cy="754" r="7"/><polyline points="0,900 180,900"/><circle cx="180" cy="900" r="7"/><polyline points="0,960 150,960 150,1015 180,1015"/><circle cx="180" cy="1015" r="7"/><polyline points="0,1040 120,1040 120,1150 180,1150"/><circle cx="180" cy="1150" r="7"/></svg>
+    <p class="abs bloque etiqueta" style="top:301px;" data-nombre="Removedor WDT"><strong>Removedor WDT</strong><span>Agujas finas que deshacen los grumos del café molido.</span></p>
+    <p class="abs bloque etiqueta" style="top:417px;" data-nombre="Distribuidor"><strong>Distribuidor</strong><span>Nivela el café en el portafiltro antes de apisonar.</span></p>
+    <p class="abs bloque etiqueta" style="top:573px;" data-nombre="Anillo dosificador"><strong>Anillo dosificador</strong><span>Evita que el café se riegue al dosificar.</span></p>
+    <p class="abs bloque etiqueta" style="top:737px;" data-nombre="Malla para la pastilla"><strong>Malla para la pastilla</strong><span>Va sobre el café apisonado y ayuda a repartir el agua.</span></p>
+    <p class="abs bloque etiqueta" style="top:883px;" data-nombre="Aguja limpiadora"><strong>Aguja limpiadora</strong><span>Para retirar restos de café en orificios y rincones.</span></p>
+    <p class="abs bloque etiqueta" style="top:998px;" data-nombre="Brocha"><strong>Brocha</strong><span>Limpia el café que queda en el portafiltro y la máquina.</span></p>
+    <p class="abs bloque etiqueta" style="top:1133px;" data-nombre="Tamper"><strong>Tamper</strong><span>Apisona el café con una presión pareja.</span></p>
   </section>
 </div>
 
 <div class="fila">
-  <section class="frame dis" id="3-pasos">
+  <section class="frame dis" id="4-pasos">
     <div class="abs bloque grande" style="font-size:88px;">Arma la pastilla</div>
     <div class="abs bloque pasos" data-nombre="pasos">
       <div><b>01</b><p><strong>Dosifica</strong><span>Pesa 18 g y ponlos en el portafiltro<br>con el anillo dosificador.</span></p></div>
-      <div><b>02</b><p><strong>Remueve</strong><span>Con la aguja, deshaz los grumos<br>en círculos pequeños.</span></p></div>
+      <div><b>02</b><p><strong>Remueve</strong><span>Con el removedor WDT, deshaz<br>los grumos en círculos pequeños.</span></p></div>
       <div><b>03</b><p><strong>Nivela</strong><span>Gira el distribuidor hasta dejar<br>la superficie plana.</span></p></div>
       <div><b>04</b><p><strong>Apisona</strong><span>Presiona recto y parejo,<br>sin inclinar el tamper.</span></p></div>
     </div>
@@ -110,13 +136,13 @@
   </section>
 
   <!-- estacion-espresso-1.jpg desplazada 154 px: estación centrada en vertical, sin texto. -->
-  <section class="frame foto-lam" id="4-estacion" data-producto="210,362,909,987">
+  <section class="frame foto-lam" id="5-estacion" data-producto="210,362,909,987">
     <img src="../../brand/fotos/estacion-espresso-1.jpg" alt="Estación de espresso con el portafiltro, tamper, distribuidor y aguja" style="object-position: center 46%;">
   </section>
 </div>
 
 <div class="fila">
-  <section class="frame dis" id="5-tiempo">
+  <section class="frame dis" id="6-tiempo">
     <div class="abs bloque grande" style="font-size:88px;">Mide el tiempo</div>
     <p class="abs bloque apoyo" style="top:290px;">Desde que empieza a salir hasta tener 36 g en la taza.</p>
     <div class="abs bloque linea-t num" data-nombre="línea de tiempo" style="top:470px;">
@@ -132,7 +158,7 @@
     <div class="abs logo">{{LOGO_COMPLETO}}</div>
   </section>
 
-  <section class="frame dis" id="6-cierre">
+  <section class="frame dis" id="7-cierre">
     <div class="abs bloque grande">Guárdala para<br>tu próxima<br><em>taza</em></div>
     <p class="abs bloque apoyo" style="top:620px;">Las piezas de esta guía están en nuestro catálogo.</p>
     <div class="abs logo">{{LOGO_COMPLETO}}</div>
