@@ -44,7 +44,7 @@ menor.
 ### Densidad por lámina
 - Lámina de foto: nombre del producto y una indicación corta. El logo va en las láminas de
   diseño, no sobre la foto.
-- Ficha de producto: nombre, una línea de uso, hasta 3 datos, remisión al catálogo y llamado a WhatsApp.
+- Ficha de producto: nombre, una línea de uso, hasta 4 datos, remisión al catálogo y llamado a WhatsApp.
 - Guía: una idea por lámina (la portada lleva receta; los tiempos van en la siguiente).
 - Llegada: "Llegó", el nombre del producto y el llamado a WhatsApp.
 

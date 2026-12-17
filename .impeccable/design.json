@@ -164,7 +164,7 @@
       "**Do** usar fotos reales originales (`brand/fotos/`), nunca capturas del feed.",
       "**Do** escribir sobre zonas lisas medidas: carbón sobre la madera (≈5,5:1) o sobre pared blanca.",
       "**Do** renderizar con `node design/tools/render-instagram.js <archivo.html> <carpeta>` y publicar solo piezas con 0 fallas.",
-      "**Do** mantener una idea por lámina y como máximo 3 datos en la ficha.",
+      "**Do** mantener una idea por lámina y como máximo 4 datos en la ficha.",
       "**Do** marcar como \"Por confirmar\" lo que no esté confirmado."
     ],
     "donts": [

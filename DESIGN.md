@@ -182,7 +182,7 @@ Fondo blanco, título display arriba a la izquierda (top 132px), contenido, logo
 abajo a la izquierda y llamado abajo a la derecha.
 
 ### Ficha de producto
-Tabla de hasta 3 filas: etiqueta en gris de apoyo a la izquierda, valor en carbón a la
+Tabla de hasta 4 filas: etiqueta en gris de apoyo a la izquierda, valor en carbón a la
 derecha, líneas de 2px arriba y abajo, 26px de relleno vertical. Debajo, una línea en carbón que remite al
 catálogo ("Precio y disponibilidad en nuestro catálogo."). Nunca un precio.
 
@@ -217,7 +217,7 @@ azul tinta 600.
   blanca.
 - **Do** renderizar con `node design/tools/render-instagram.js <archivo.html> <carpeta>` y
   publicar solo piezas con 0 fallas.
-- **Do** mantener una idea por lámina y como máximo 3 datos en la ficha.
+- **Do** mantener una idea por lámina y como máximo 4 datos en la ficha.
 - **Do** marcar como "Por confirmar" lo que no esté confirmado.
 
 ### Don't:
