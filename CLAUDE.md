@@ -6,7 +6,8 @@ económica y media. Instagram: https://www.instagram.com/kafucoffeegear/
 
 ## Idioma
 Todo el contenido de cara al cliente va en **español de Ecuador** (tuteo cercano, sin
-modismos de España). Precios en USD.
+modismos de España). Precios en USD, **solo en el catálogo**: las publicaciones no
+llevan precios.
 
 ## Identidad de marca (lo que está definido)
 - **Logo oficial**: `brand/logo/` (PDF original + SVG/PNG exportados).

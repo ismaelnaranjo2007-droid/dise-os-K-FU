@@ -19,12 +19,6 @@ typography:
     fontWeight: 600
     lineHeight: 1.02
     letterSpacing: "-0.03em"
-  price:
-    fontFamily: "Poppins, sans-serif"
-    fontSize: "150px"
-    fontWeight: 600
-    lineHeight: 1
-    letterSpacing: "-0.05em"
   body:
     fontFamily: "Poppins, sans-serif"
     fontSize: "32px"
@@ -68,9 +62,6 @@ components:
     textColor: "{colors.carbon-kafu}"
     typography: "{typography.data-row}"
     padding: "26px 0"
-  precio:
-    textColor: "{colors.azul-tinta}"
-    typography: "{typography.price}"
   accion-whatsapp:
     textColor: "{colors.carbon-kafu}"
     typography: "{typography.label}"
@@ -114,7 +105,7 @@ Paleta casi monocroma tomada del logo, con un único acento frío.
   pared blanca), líneas de la ficha.
 
 ### Secondary
-- **Azul tinta** (#2142C4): precio, tiempos de la guía, cifras clave y la palabra
+- **Azul tinta** (#2142C4): tiempos de la guía, cifras clave y la palabra
   "WhatsApp" del llamado. Nunca fondos ni superficies grandes.
 
 ### Neutral
@@ -138,14 +129,13 @@ como medidas.
 - **Display** (600, 112px, 0.98, -0.04em): nombre del producto o título de la guía en la
   lámina de diseño. Puede crecer para una sola palabra ("Llegó", 220px).
 - **Photo title** (600, 104px, 1.02, -0.03em): nombre del producto sobre la foto.
-- **Price** (600, 150px, 1, -0.05em, azul tinta): precio en la ficha.
 - **Data** (Geist Mono 500, 96px, -0.04em): cifras de receta (g, °C, proporción); la unidad
   va en Poppins 500 40px.
 - **Data row** (Geist Mono 400, 30px): filas de la ficha.
 - **Body** (400, 32px, 1.4, máx. 720px, gris de apoyo): línea de uso o de apoyo.
 - **Label** (500, 26px): "Desliza →", llamado a WhatsApp.
-- **Note** (Geist Mono 500, 20px, 0.06em, mayúsculas, gris de apoyo): notas como "Precio de
-  ejemplo".
+- **Note** (Geist Mono 500, 20px, 0.06em, mayúsculas, gris de apoyo): notas como "Por
+  confirmar".
 
 ### Named Rules
 **The Mono Mide Rule.** Geist Mono solo para valores medidos (gramos, temperatura, tiempos,
@@ -193,8 +183,8 @@ abajo a la izquierda y llamado abajo a la derecha.
 
 ### Ficha de producto
 Tabla de hasta 3 filas: etiqueta en gris de apoyo a la izquierda, valor en carbón a la
-derecha, líneas de 2px arriba y abajo, 26px de relleno vertical. Debajo, el precio en azul
-tinta y, si aplica, una nota.
+derecha, líneas de 2px arriba y abajo, 26px de relleno vertical. Debajo, una línea en carbón que remite al
+catálogo ("Precio y disponibilidad en nuestro catálogo."). Nunca un precio.
 
 ### Datos de receta
 Rejilla de 2 × 2: cifra en Geist Mono 96px con unidad en Poppins, descripción en 26px gris.
@@ -228,9 +218,10 @@ azul tinta 600.
 - **Do** renderizar con `node design/tools/render-instagram.js <archivo.html> <carpeta>` y
   publicar solo piezas con 0 fallas.
 - **Do** mantener una idea por lámina y como máximo 3 datos en la ficha.
-- **Do** marcar como "Precio de ejemplo" o "Por confirmar" lo que no esté confirmado.
+- **Do** marcar como "Por confirmar" lo que no esté confirmado.
 
 ### Don't:
+- **Don't** poner precios en las publicaciones: van solo en el catálogo.
 - **Don't** poner texto dentro de recuadros sobre la foto ni fotos dentro de marcos.
 - **Don't** usar imágenes generadas con IA ni degradados.
 - **Don't** poner texto sobre hojas, flores, objetos o el producto.

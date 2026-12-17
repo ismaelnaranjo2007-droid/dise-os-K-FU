@@ -10,11 +10,11 @@ Cada publicación se arma con dos tipos de lámina y nada más:
    de alto contraste de la propia foto (pasto oscuro → texto blanco; mesa clara → texto
    carbón). Nunca texto dentro de recuadros sobre la foto, nunca foto dentro de un marco.
 2. **Lámina de diseño**: sin foto. Fondo blanco liso, como la hoja técnica de un barista:
-   nombre grande, ficha con datos en tabla, precio y tiempos en azul tinta.
+   nombre grande, ficha con datos en tabla, cifras y tiempos en azul tinta.
 
 | Pieza | Lámina 1 | Lámina 2+ |
 |---|---|---|
-| Producto + precio | Foto del producto con su nombre | Ficha: uso, datos, precio, WhatsApp |
+| Producto | Foto del producto con su nombre | Ficha: uso, datos, "precio en el catálogo", WhatsApp |
 | Guía de preparación | Lámina de diseño con la receta | Tiempos, pasos (diseño) y fotos del proceso |
 | Llegadas y stock | "Llegó" en lámina de diseño, o en foto si tiene zona limpia | Ficha del producto |
 
@@ -44,7 +44,7 @@ menor.
 ### Densidad por lámina
 - Lámina de foto: nombre del producto y una indicación corta. El logo va en las láminas de
   diseño, no sobre la foto.
-- Ficha de producto: nombre, una línea de uso, hasta 3 datos, precio y llamado a WhatsApp.
+- Ficha de producto: nombre, una línea de uso, hasta 3 datos, remisión al catálogo y llamado a WhatsApp.
 - Guía: una idea por lámina (la portada lleva receta; los tiempos van en la siguiente).
 - Llegada: "Llegó", el nombre del producto y el llamado a WhatsApp.
 
@@ -53,13 +53,13 @@ menor.
 |---|---|
 | Carbón Kafu (texto, logo) | `#2C303A` |
 | Blanco (fondo de láminas de diseño, texto sobre fotos oscuras) | `#FFFFFF` |
-| Azul tinta (precio, tiempos, datos clave) | `#2142C4` |
+| Azul tinta (tiempos, datos clave, "WhatsApp") | `#2142C4` |
 | Gris de apoyo (textos secundarios) | `#6B6F78` |
 
 Sin degradados. El azul tinta solo marca cifras y acciones; nunca fondos.
 
 ## Tipografía
-- **Poppins** 600 para títulos y precio; 400–500 para textos. Es la familia que acompaña al
+- **Poppins** 600 para títulos; 400–500 para textos. Es la familia que acompaña al
   descriptor "COFFEE GEAR" del logo.
 - **Geist Mono** solo para datos medidos: gramos, temperatura, tiempos y fichas técnicas.
 
@@ -94,7 +94,9 @@ Sin degradados. El azul tinta solo marca cifras y acciones; nunca fondos.
 ## Textos
 - Sin palabras de "barato" (barato, ganga, remate). Hablar de valor y accesibilidad.
 - Sin exagerar características: datos reales y concretos.
-- Precios y datos de las maquetas son **de ejemplo** hasta tener la lista de precios.
+- **Las publicaciones no llevan precios**: los precios van solo en el catálogo. Las
+  publicaciones remiten al catálogo y a WhatsApp.
+- Datos de las maquetas marcados "Por confirmar" hasta tener la ficha real del producto.
 
 ## Historial
 - `direcciones.html` / `tablero-comparativo.png`: primera ronda (Hoja de receta, Foto +

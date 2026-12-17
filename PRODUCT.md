@@ -65,7 +65,8 @@ delivery, warranty]_
 
 ## Instagram Content System (confirmed)
 Priority post types:
-1. Product + price: real product photo, price in USD, call to write on WhatsApp.
+1. Product: real product photo, name, use and real specs, call to write on WhatsApp.
+   Posts never show prices: prices live only in the catalog (set by the brand owner).
 2. Brewing guides: educational carousels (recipes, grind, ratios, common mistakes).
 3. Arrivals and stock: new products, restocks, bundles.
 
@@ -89,5 +90,5 @@ Anti-goals (binding):
 ## Product Principles
 1. Accessible specialty coffee: show that good coffee at home doesn't require expensive gear.
 2. Teach before selling: each piece should help the brewer improve, then show the product.
-3. Real over decorative: real photos, real prices, real specs.
+3. Real over decorative: real photos and real specs (prices only in the catalog).
 4. Every piece leads to a simple next step: write on WhatsApp.

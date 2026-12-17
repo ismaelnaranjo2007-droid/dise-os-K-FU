@@ -54,10 +54,6 @@
         "displayName": "photo-title",
         "purpose": "Nombre del producto sobre la foto."
       },
-      "price": {
-        "displayName": "price",
-        "purpose": "Precio en la ficha."
-      },
       "body": {
         "displayName": "body",
         "purpose": "Línea de uso o apoyo."
@@ -91,14 +87,6 @@
       "description": "Hasta 3 datos en tabla con líneas de 2px.",
       "html": "<div class=\"ds-ficha\"><div><span>Color</span><span>Negro</span></div><div><span>Forma</span><span>Redonda</span></div></div>",
       "css": ".ds-ficha{font:400 15px/1 'Geist Mono',monospace;color:#2C303A;width:320px}.ds-ficha div{display:flex;justify-content:space-between;padding:13px 0;border-top:2px solid #2C303A}.ds-ficha div:last-child{border-bottom:2px solid #2C303A}.ds-ficha span:first-child{color:#6B6F78}"
-    },
-    {
-      "name": "Precio",
-      "kind": "custom",
-      "refersTo": "precio",
-      "description": "Precio en azul tinta.",
-      "html": "<div class=\"ds-precio\">$00.00</div>",
-      "css": ".ds-precio{font:600 75px/1 Poppins,sans-serif;letter-spacing:-0.05em;color:#2142C4;font-variant-numeric:tabular-nums}"
     },
     {
       "name": "Llamado a WhatsApp",
@@ -177,9 +165,10 @@
       "**Do** escribir sobre zonas lisas medidas: carbón sobre la madera (≈5,5:1) o sobre pared blanca.",
       "**Do** renderizar con `node design/tools/render-instagram.js <archivo.html> <carpeta>` y publicar solo piezas con 0 fallas.",
       "**Do** mantener una idea por lámina y como máximo 3 datos en la ficha.",
-      "**Do** marcar como \"Precio de ejemplo\" o \"Por confirmar\" lo que no esté confirmado."
+      "**Do** marcar como \"Por confirmar\" lo que no esté confirmado."
     ],
     "donts": [
+      "**Don't** poner precios en las publicaciones: van solo en el catálogo.",
       "**Don't** poner texto dentro de recuadros sobre la foto ni fotos dentro de marcos.",
       "**Don't** usar imágenes generadas con IA ni degradados.",
       "**Don't** poner texto sobre hojas, flores, objetos o el producto.",

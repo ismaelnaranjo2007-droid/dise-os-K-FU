@@ -43,7 +43,6 @@
   .dis .ficha div { display: flex; justify-content: space-between; padding: 26px 0; border-top: 2px solid var(--carbon); }
   .dis .ficha div:last-child { border-bottom: 2px solid var(--carbon); }
   .dis .ficha span:first-child { color: var(--suave); }
-  .dis .precio { left: 108px; top: 860px; color: var(--tinta); font: 600 150px/1 Poppins; letter-spacing: -0.05em; }
   .dis .nota { left: 112px; top: 1076px; font: 500 20px/1 "Geist Mono"; letter-spacing: .06em; text-transform: uppercase; color: var(--suave); }
 
   .dis .datos { left: 108px; right: 108px; top: 560px; display: grid; grid-template-columns: 1fr 1fr; row-gap: 72px; }
@@ -65,7 +64,7 @@
 </head>
 <body>
 
-<!-- Carrusel de producto: 1) foto  2) ficha -->
+<!-- Carrusel de producto: 1) foto  2) ficha (sin precio: los precios van en el catálogo) -->
 <div class="fila">
   <!-- knockbox-5.jpg a 1110×1665 (escala 0,8327), subida 200 px: la knock box queda centrada
        en horizontal y el grupo producto + texto, centrado en vertical; el texto, alineado a la izquierda. -->
@@ -84,8 +83,7 @@
       <div><span>Forma</span><span>Redonda</span></div>
       <div><span>Medidas</span><span>Por confirmar</span></div>
     </div>
-    <div class="abs bloque precio num">$00.00</div>
-    <div class="abs bloque nota">Precio de ejemplo</div>
+    <p class="abs bloque apoyo" style="top:860px; color:var(--carbon);">Precio y disponibilidad<br>en nuestro catálogo.</p>
     <div class="abs logo">{{LOGO_COMPLETO}}</div>
     <p class="abs bloque accion">Pídelo por <b>WhatsApp</b></p>
   </section>

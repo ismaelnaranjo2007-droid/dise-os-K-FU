@@ -17,7 +17,8 @@
   equipo (báscula, molino, tetera cuello de cisne, filtros, métodos) a buen precio.
 
 ## Flujo de venta (confirmado)
-Instagram → catálogo y precios → pedido por WhatsApp. Por ahora no hay sitio web.
+Instagram → catálogo y precios → pedido por WhatsApp. Las publicaciones no muestran
+precios: los precios están solo en el catálogo. Por ahora no hay sitio web.
 
 ## Material real disponible
 Fotos de producto propias y lista de precios (pendiente subirlas al repo). No hay
