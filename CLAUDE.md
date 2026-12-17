@@ -16,8 +16,9 @@ modismos de España). Precios en USD.
 - **Color principal**: Carbón Kafu `#2C303A` (único color del logo).
 - **Fondo base**: blanco `#FFFFFF`.
 - **Tipografía del descriptor**: geométrica sans de tracking amplio (similar a Poppins).
-- **Estética**: minimalista pero abierta; el estilo final aún se está descubriendo.
-  Proponer variantes y documentar lo que se apruebe en `brand/` antes de fijarlo.
+- **Estética**: minimalista pero abierta. El sistema visual de Instagram está **aprobado**
+  y fijado en `DESIGN.md` ("La hoja del barista": foto real directa + lámina de diseño).
+  Cambios al sistema: proponer variantes y actualizar `DESIGN.md` solo tras aprobación.
 
 ## Reglas de uso del logo
 - No deformar, rotar ni cambiar proporciones; no aplicar sombras ni degradados.
@@ -31,4 +32,6 @@ El contexto de marketing que leen las skills de marketing está en
 
 ## Impeccable
 `PRODUCT.md` es el contexto de producto de la skill `impeccable` (`/impeccable ...`).
-Todavía no hay `DESIGN.md`: se creará cuando se apruebe una dirección visual.
+`DESIGN.md` es el sistema visual aprobado (tokens en el frontmatter, reglas en el cuerpo;
+extensión en `.impeccable/design.json`). Toda pieza nueva se renderiza con
+`node design/tools/render-instagram.js <archivo.html> <carpeta>` y se publica solo con 0 fallas.

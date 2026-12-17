@@ -1,6 +1,7 @@
 # Dirección visual de Instagram — Kafu
 
-Estado: **propuesta en revisión** (aún no es el `DESIGN.md` definitivo).
+Estado: **aprobado**. El sistema está fijado en `DESIGN.md` (raíz); este README guarda el
+detalle de fotos, mediciones e historial.
 
 ## Sistema: foto directa + lámina de diseño
 Cada publicación se arma con dos tipos de lámina y nada más:

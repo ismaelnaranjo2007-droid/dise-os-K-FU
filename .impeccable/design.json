@@ -1,0 +1,191 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-17T17:34:49.436708Z",
+  "title": "Design System: Kafu Coffee Gear",
+  "extensions": {
+    "colorMeta": {
+      "carbon-kafu": {
+        "role": "primary",
+        "displayName": "Carbón Kafu",
+        "canonical": "#2C303A",
+        "tonalRamp": [
+          "#1a1c22",
+          "#2C303A",
+          "#3f4452",
+          "#565c6c",
+          "#737987",
+          "#9a9fab",
+          "#c6c9d0",
+          "#eceef1"
+        ]
+      },
+      "azul-tinta": {
+        "role": "secondary",
+        "displayName": "Azul tinta",
+        "canonical": "#2142C4",
+        "tonalRamp": [
+          "#0f1f5e",
+          "#18308f",
+          "#2142C4",
+          "#4a65d4",
+          "#7a8fe0",
+          "#a6b4ea",
+          "#cdd5f4",
+          "#eef1fb"
+        ]
+      },
+      "blanco": {
+        "role": "neutral",
+        "displayName": "Blanco",
+        "canonical": "#FFFFFF"
+      },
+      "gris-apoyo": {
+        "role": "neutral",
+        "displayName": "Gris de apoyo",
+        "canonical": "#6B6F78"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "display",
+        "purpose": "Título de lámina de diseño."
+      },
+      "photo-title": {
+        "displayName": "photo-title",
+        "purpose": "Nombre del producto sobre la foto."
+      },
+      "price": {
+        "displayName": "price",
+        "purpose": "Precio en la ficha."
+      },
+      "body": {
+        "displayName": "body",
+        "purpose": "Línea de uso o apoyo."
+      },
+      "label": {
+        "displayName": "label",
+        "purpose": "Desliza y llamado a WhatsApp."
+      },
+      "data": {
+        "displayName": "data",
+        "purpose": "Cifras de receta."
+      },
+      "data-row": {
+        "displayName": "data-row",
+        "purpose": "Filas de la ficha."
+      },
+      "note": {
+        "displayName": "note",
+        "purpose": "Notas en mayúsculas."
+      }
+    },
+    "shadows": [],
+    "motion": [],
+    "breakpoints": []
+  },
+  "components": [
+    {
+      "name": "Ficha de producto",
+      "kind": "card",
+      "refersTo": "ficha-fila",
+      "description": "Hasta 3 datos en tabla con líneas de 2px.",
+      "html": "<div class=\"ds-ficha\"><div><span>Color</span><span>Negro</span></div><div><span>Forma</span><span>Redonda</span></div></div>",
+      "css": ".ds-ficha{font:400 15px/1 'Geist Mono',monospace;color:#2C303A;width:320px}.ds-ficha div{display:flex;justify-content:space-between;padding:13px 0;border-top:2px solid #2C303A}.ds-ficha div:last-child{border-bottom:2px solid #2C303A}.ds-ficha span:first-child{color:#6B6F78}"
+    },
+    {
+      "name": "Precio",
+      "kind": "custom",
+      "refersTo": "precio",
+      "description": "Precio en azul tinta.",
+      "html": "<div class=\"ds-precio\">$00.00</div>",
+      "css": ".ds-precio{font:600 75px/1 Poppins,sans-serif;letter-spacing:-0.05em;color:#2142C4;font-variant-numeric:tabular-nums}"
+    },
+    {
+      "name": "Llamado a WhatsApp",
+      "kind": "custom",
+      "refersTo": "accion-whatsapp",
+      "description": "Llamado al pie de la lámina de diseño.",
+      "html": "<p class=\"ds-accion\">Pídelo por <b>WhatsApp</b></p>",
+      "css": ".ds-accion{font:500 13px/1 Poppins,sans-serif;color:#2C303A}.ds-accion b{color:#2142C4;font-weight:600}"
+    },
+    {
+      "name": "Título de lámina",
+      "kind": "custom",
+      "refersTo": "lamina-diseno",
+      "description": "Display sobre fondo blanco.",
+      "html": "<div class=\"ds-display\">Knock box</div>",
+      "css": ".ds-display{font:600 56px/0.98 Poppins,sans-serif;letter-spacing:-0.04em;color:#2C303A;background:#fff;padding:24px}"
+    },
+    {
+      "name": "Dato de receta",
+      "kind": "custom",
+      "refersTo": "lamina-diseno",
+      "description": "Cifra medida con unidad.",
+      "html": "<div class=\"ds-dato\"><b>93<small>°C</small></b><span>temperatura</span></div>",
+      "css": ".ds-dato b{display:block;font:500 48px/1 'Geist Mono',monospace;letter-spacing:-0.04em;color:#2C303A}.ds-dato small{font:500 20px/1 Poppins,sans-serif;margin-left:4px}.ds-dato span{font:400 13px/1.3 Poppins,sans-serif;color:#6B6F78}"
+    }
+  ],
+  "narrative": {
+    "northStar": "La hoja del barista",
+    "overview": "Kafu se ve como el equipo que vende: negro mate, madera cálida y datos exactos. Cada\npublicación usa solo dos materiales: la **foto real** del producto a pantalla completa, sin\nnada encima salvo texto directo sobre una zona lisa de la propia foto, y la **lámina de\ndiseño**, una hoja blanca con nombre grande, ficha en tabla y cifras en azul tinta, como\nla libreta de recetas de un barista.\n\nEl aire es parte del producto: pocas piezas de información por lámina, el producto\nrespirando hacia los bordes y el texto lejos de él. Rechazado de forma explícita: imágenes\ngeneradas con IA, degradados, texto dentro de recuadros sobre la foto, fotos dentro de\nmarcos, vocabulario de \"barato\" y descripciones exageradas.",
+    "keyCharacteristics": [
+      "Formato 4:5 (1080 × 1350). Dos tipos de lámina y nada más.",
+      "Foto real a sangre; texto directo sobre zona lisa y de alto contraste.",
+      "Lámina de diseño blanca, sin cuadrícula ni decoración.",
+      "Poppins para palabras, Geist Mono solo para datos medidos.",
+      "Un solo acento (azul tinta) para cifras y acciones."
+    ],
+    "rules": [
+      {
+        "name": "The Sin Degradados Rule",
+        "body": "Todo color es plano. Ningún degradado, ni en fondos, ni en texto, ni para \"rescatar\" el contraste sobre una foto.",
+        "section": "colors"
+      },
+      {
+        "name": "The Un Acento Rule",
+        "body": "El azul tinta marca solo cifras y acciones; si algo más pide color, va en carbón.",
+        "section": "colors"
+      },
+      {
+        "name": "The Mono Mide Rule",
+        "body": "Geist Mono solo para valores medidos (gramos, temperatura, tiempos, fichas). Nunca para títulos ni frases.",
+        "section": "typography"
+      },
+      {
+        "name": "The Margen de Respeto Rule",
+        "body": "El producto (con su base) queda a ≥ 96px de los lados y ≥ 64px arriba y abajo. Lo verifica `render-instagram.js`.",
+        "section": "layout"
+      },
+      {
+        "name": "The El Texto No Toca Rule",
+        "body": "Entre cualquier texto y el producto hay ≥ 48px; entre bloques de texto, ≥ 32px. Si no cabe, se quita información.",
+        "section": "layout"
+      },
+      {
+        "name": "The Zona Lisa Rule",
+        "body": "El texto sobre foto va en una zona lisa (pared, mesa) que sea claramente clara u oscura, con ≥ 3:1 en texto grande y ≥ 4.5:1 en texto menor, medido. Si la foto no tiene esa zona, la lámina de foto va sin texto y el texto pasa a una lámina de diseño.",
+        "section": "layout"
+      },
+      {
+        "name": "The Eje Rule",
+        "body": "En la foto de producto, el producto va centrado en horizontal y el grupo producto + texto se centra en vertical; el texto va debajo del producto, alineado a la izquierda en el margen de 108px.",
+        "section": "layout"
+      }
+    ],
+    "dos": [
+      "**Do** usar fotos reales originales (`brand/fotos/`), nunca capturas del feed.",
+      "**Do** escribir sobre zonas lisas medidas: carbón sobre la madera (≈5,5:1) o sobre pared blanca.",
+      "**Do** renderizar con `node design/tools/render-instagram.js <archivo.html> <carpeta>` y publicar solo piezas con 0 fallas.",
+      "**Do** mantener una idea por lámina y como máximo 3 datos en la ficha.",
+      "**Do** marcar como \"Precio de ejemplo\" o \"Por confirmar\" lo que no esté confirmado."
+    ],
+    "donts": [
+      "**Don't** poner texto dentro de recuadros sobre la foto ni fotos dentro de marcos.",
+      "**Don't** usar imágenes generadas con IA ni degradados.",
+      "**Don't** poner texto sobre hojas, flores, objetos o el producto.",
+      "**Don't** poner el logo sobre la foto; va en la lámina de diseño.",
+      "**Don't** usar \"barato\", \"ganga\", \"remate\" ni exagerar características.",
+      "**Don't** deformar, rotar, sombrear ni recolorear el logo fuera de carbón o blanco."
+    ]
+  }
+}
