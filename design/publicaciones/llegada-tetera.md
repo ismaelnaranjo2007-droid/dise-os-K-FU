@@ -10,5 +10,8 @@ Carrusel de 3 láminas (`llegada-tetera.html` → `llegada-tetera/`), tomadas de
 | 2 | Foto `tetera-electrica-4` | Sin texto (la tetera llena la foto) |
 | 3 | Diseño | Características: eléctrica, cuello de cisne, temperatura controlable, 1 litro + catálogo + WhatsApp |
 
+**Versión elegida: fondo carbón** (`llegada-tetera-oscura.html` → `llegada-tetera-oscura/`;
+`comparacion.png` muestra clara y oscura). La versión clara queda como referencia.
+
 Listo para publicar: `llegada-tetera-listo/` (imágenes en orden y `descripcion.txt`).
 Sin precio: va en el catálogo.

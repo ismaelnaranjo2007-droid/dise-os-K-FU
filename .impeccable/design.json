@@ -43,6 +43,16 @@
         "role": "neutral",
         "displayName": "Gris de apoyo",
         "canonical": "#6B6F78"
+      },
+      "azul-claro": {
+        "role": "secondary",
+        "displayName": "Azul claro",
+        "canonical": "#9DB0FF"
+      },
+      "gris-claro": {
+        "role": "neutral",
+        "displayName": "Gris claro",
+        "canonical": "#B4B8C0"
       }
     },
     "typographyMeta": {

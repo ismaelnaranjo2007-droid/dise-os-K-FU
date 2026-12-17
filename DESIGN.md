@@ -6,6 +6,8 @@ colors:
   blanco: "#FFFFFF"
   azul-tinta: "#2142C4"
   gris-apoyo: "#6B6F78"
+  azul-claro: "#9DB0FF"
+  gris-claro: "#B4B8C0"
 typography:
   display:
     fontFamily: "Poppins, sans-serif"
@@ -57,6 +59,10 @@ components:
   lamina-diseno:
     backgroundColor: "{colors.blanco}"
     textColor: "{colors.carbon-kafu}"
+    size: "1080x1350"
+  lamina-diseno-oscura:
+    backgroundColor: "{colors.carbon-kafu}"
+    textColor: "{colors.blanco}"
     size: "1080x1350"
   ficha-fila:
     textColor: "{colors.carbon-kafu}"
@@ -112,6 +118,11 @@ Paleta casi monocroma tomada del logo, con un único acento frío.
 - **Blanco** (#FFFFFF): fondo de la lámina de diseño; texto sobre zonas claramente oscuras
   de una foto.
 - **Gris de apoyo** (#6B6F78): línea de uso, etiquetas de la ficha, notas.
+
+### Sobre fondo carbón (lámina oscura)
+- **Azul claro** (#9DB0FF, 6,3:1 sobre carbón): reemplaza al azul tinta, que sobre carbón
+  baja a 1,7:1.
+- **Gris claro** (#B4B8C0, 6,6:1 sobre carbón): reemplaza al gris de apoyo (2,6:1).
 
 ### Named Rules
 **The Sin Degradados Rule.** Todo color es plano. Ningún degradado, ni en fondos, ni en
@@ -180,6 +191,11 @@ texto cuando el producto llena la foto.
 ### Lámina de diseño
 Fondo blanco, título display arriba a la izquierda (top 132px), contenido, logo completo
 abajo a la izquierda y llamado abajo a la derecha.
+
+**Variante oscura** (aprobada en la llegada de la tetera): la misma lámina con fondo
+carbón, texto, logo y líneas de la ficha en blanco, azul claro en lugar del azul tinta y
+gris claro en lugar del gris de apoyo. Dentro de una misma publicación, todas las láminas
+de diseño usan la misma variante.
 
 ### Ficha de producto
 Tabla de hasta 4 filas: etiqueta en gris de apoyo a la izquierda, valor en carbón a la
