@@ -10,13 +10,18 @@
   filtrado, prensas, molinos, básculas, teteras, filtros, accesorios).
   _[pendiente: catálogo exacto]_
 - **Posicionamiento de precio**: económico y medio — café de especialidad accesible.
-- **Canales**: Instagram (@kafucoffeegear) _[pendiente: web/tienda, WhatsApp, marketplaces]_
+- **Canales**: Instagram (@kafucoffeegear) y WhatsApp para cerrar pedidos. Sin web por ahora.
 
-## Público objetivo (hipótesis inicial)
-- Personas que empiezan en el café de especialidad y quieren su primer equipo sin gastar
-  de más.
-- Aficionados de nivel medio que quieren mejorar su preparación en casa u oficina.
-- Regalo para amantes del café.
+## Público objetivo (confirmado)
+- **Principal**: aficionado intermedio que ya prepara café en casa y quiere mejorar su
+  equipo (báscula, molino, tetera cuello de cisne, filtros, métodos) a buen precio.
+
+## Flujo de venta (confirmado)
+Instagram → catálogo y precios → pedido por WhatsApp. Por ahora no hay sitio web.
+
+## Material real disponible
+Fotos de producto propias y lista de precios (pendiente subirlas al repo). No hay
+reseñas de clientes: no inventarlas.
 
 ## Propuesta de valor (borrador)
 Equipo para café de especialidad, simple y a buen precio, para preparar mejor café en

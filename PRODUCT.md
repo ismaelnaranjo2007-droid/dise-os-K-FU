@@ -1,0 +1,61 @@
+# Product
+
+<!-- impeccable:product-schema 1 -->
+
+## Platform
+
+web
+
+## Stack
+Undecided: there is no website yet. Current design work is social media graphics
+(Instagram) and brand assets. When a site is planned, its stack will be chosen then.
+
+## Users
+Primary: the intermediate home brewer in Ecuador. They already prepare coffee at home
+and want to improve their results with better gear (scale, better grinder, gooseneck
+kettle, filters, brewers) without paying premium import prices. They discover and
+evaluate products on Instagram and close the purchase through WhatsApp.
+
+## Product Purpose
+Kafu (kāfu · COFFEE GEAR) sells equipment and accessories for brewing specialty coffee
+in Ecuador, focused on budget and mid-range products. Success is a follower who sees a
+product, understands why it improves their coffee, checks the price, and writes on
+WhatsApp to buy.
+
+## Positioning
+Specialty coffee gear that is accessible in price and available locally in Ecuador.
+_[open: confirmed differentiator vs. other local sellers, e.g. curation, advice,
+delivery, warranty]_
+
+## Operating Context
+- Sales flow: Instagram (@kafucoffeegear) → catalog/prices → order closed on WhatsApp.
+- Main surfaces today: Instagram feed posts, carousels, stories and reels covers.
+- Prices are in USD.
+- No website for now.
+
+## Capabilities and Constraints
+- Content language: Spanish (Ecuador), informal "tú".
+- Do not invent prices, specs, stock or testimonials; use only the real price list and
+  product photos supplied by the brand.
+- _[open: full catalog, shipping coverage and times, payment methods, WhatsApp number]_
+
+## Brand Commitments
+- Name: Kafu, written in the logo as "kāfu" with descriptor "COFFEE GEAR".
+- Official logo assets in `brand/logo/`: full logotype, "kā" monogram and the "u"
+  isotype shaped like a dripper/filter. Do not distort, recolor arbitrarily, add
+  shadows or gradients.
+- Logo color: charcoal `#2C303A` on white `#FFFFFF`.
+- Aesthetic: minimalist but open; the final style is still being discovered.
+- Voice: close, clear and educational, without coffee snobbery; short sentences.
+
+## Evidence on Hand
+- Logo: `brand/logo/` (PDF, SVG, PNG).
+- Product photos: exist, owned by the brand. _[to be added to the repo]_
+- Price list: exists. _[to be added to the repo]_
+- No customer reviews or testimonials available: do not fabricate them.
+
+## Product Principles
+1. Accessible specialty coffee: show that good coffee at home doesn't require expensive gear.
+2. Teach before selling: each piece should help the brewer improve, then show the product.
+3. Real over decorative: real photos, real prices, real specs.
+4. Every piece leads to a simple next step: write on WhatsApp.

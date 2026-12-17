@@ -28,3 +28,7 @@ modismos de España). Precios en USD.
 Ver `.claude/skills/README.md` (origen, licencia y para qué se usa cada una).
 El contexto de marketing que leen las skills de marketing está en
 `.agents/product-marketing.md`.
+
+## Impeccable
+`PRODUCT.md` es el contexto de producto de la skill `impeccable` (`/impeccable ...`).
+Todavía no hay `DESIGN.md`: se creará cuando se apruebe una dirección visual.

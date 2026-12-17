@@ -40,3 +40,8 @@ Cada skill conserva su archivo LICENSE cuando el origen lo incluye. anthropics/s
 (Apache 2.0 en estas skills), coreyhaines31/marketingskills (MIT),
 nextlevelbuilder/ui-ux-pro-max-skill (MIT). Las licencias MIT se copiaron como
 `LICENSE-*-MIT.txt`. vercel-labs/agent-skills no declara licencia en el repositorio.
+
+## Impeccable (añadida después)
+| Skill | Origen | Uso |
+|---|---|---|
+| impeccable | pbakaus/impeccable (Apache 2.0) | Dirección de diseño, crítica, auditoría y pulido de interfaces; usa `PRODUCT.md` y `DESIGN.md` |
