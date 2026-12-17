@@ -74,6 +74,11 @@ Layout rule (binding, set by the brand owner):
 - Never put a photo inside a box, frame or rounded card.
 - Text goes either directly on a high-contrast area of the full-bleed photo, or on a
   separate design-only slide with no photo.
+- Product breathing room: the whole product (including its base, e.g. a scale) stays at
+  least 96 px from the left/right edges and 64 px from the top/bottom of a 1080 × 1350 post.
+- Text never overlaps the product: at least 48 px of clear space around it.
+- Visual harmony over density: few pieces of information per slide, at least 32 px
+  between text blocks, no crowded areas.
 
 Anti-goals (binding):
 - No AI-generated images. Only real product photography.

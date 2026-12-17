@@ -8,17 +8,43 @@ Cada publicación se arma con dos tipos de lámina y nada más:
 1. **Lámina de foto**: foto real a pantalla completa. El texto va directo sobre una zona
    de alto contraste de la propia foto (pasto oscuro → texto blanco; mesa clara → texto
    carbón). Nunca texto dentro de recuadros sobre la foto, nunca foto dentro de un marco.
-2. **Lámina de diseño**: sin foto. Fondo blanco con cuadrícula fina, como la hoja técnica
-   de un barista: nombre grande, ficha con datos en tabla, precio y tiempos en azul tinta.
+2. **Lámina de diseño**: sin foto. Fondo blanco liso, como la hoja técnica de un barista:
+   nombre grande, ficha con datos en tabla, precio y tiempos en azul tinta.
 
 | Pieza | Lámina 1 | Lámina 2+ |
 |---|---|---|
 | Producto + precio | Foto del producto con su nombre | Ficha: uso, datos, precio, WhatsApp |
-| Guía de preparación | Lámina de diseño con receta y línea de tiempo | Pasos (diseño) y fotos del proceso |
-| Llegadas y stock | Foto con "Llegó" sobre zona clara u oscura | Ficha del producto |
+| Guía de preparación | Lámina de diseño con la receta | Tiempos, pasos (diseño) y fotos del proceso |
+| Llegadas y stock | "Llegó" en lámina de diseño, o en foto si tiene zona limpia | Ficha del producto |
 
 Maquetas: `sistema.html` → `sistema-png/` (render con
 `node design/tools/render-instagram.js design/direccion-visual/sistema.html design/direccion-visual/sistema-png`).
+
+## Reglas de composición (verificadas automáticamente)
+`design/tools/render-instagram.js` revisa cada pieza al renderizarla y marca con ✗ lo
+que no cumpla:
+
+| Regla | Medida en una pieza de 1080 × 1350 |
+|---|---|
+| Margen de respeto del producto (con su base) | ≥ 96 px a los lados (la cuadrícula del perfil recorta 34 px por lado), ≥ 64 px arriba y abajo |
+| El texto nunca toca el producto | ≥ 48 px de aire entre cualquier texto y el producto |
+| Sin zonas saturadas | ≥ 32 px entre bloques de texto |
+| Zona segura del texto | x 60…1020, y 60…1290 |
+
+En las láminas de foto, el producto se declara en la sección con
+`data-producto="x1,y1,x2,y2; …"`: un rectángulo por cada parte (sorbete, vaso, báscula).
+Los bloques de texto llevan la clase `bloque`.
+
+Además, de forma manual: el texto se apoya en una zona lisa (pared, pasto, mesa), sin hojas
+ni objetos detrás, con contraste de al menos 3:1 en texto grande (≥ 24 px) y 4.5:1 en texto
+menor.
+
+### Densidad por lámina
+- Lámina de foto: nombre del producto y una indicación corta. El logo va en las láminas de
+  diseño, no sobre la foto.
+- Ficha de producto: nombre, una línea de uso, hasta 3 datos, precio y llamado a WhatsApp.
+- Guía: una idea por lámina (la portada lleva receta; los tiempos van en la siguiente).
+- Llegada: "Llegó", el nombre del producto y el llamado a WhatsApp.
 
 ## Paleta
 | Rol | Color |
@@ -26,7 +52,7 @@ Maquetas: `sistema.html` → `sistema-png/` (render con
 | Carbón Kafu (texto, logo) | `#2C303A` |
 | Blanco (fondo de láminas de diseño, texto sobre fotos oscuras) | `#FFFFFF` |
 | Azul tinta (precio, tiempos, datos clave) | `#2142C4` |
-| Línea de cuadrícula | `#E4E6EC` |
+| Gris de apoyo (textos secundarios) | `#6B6F78` |
 
 Sin degradados. El azul tinta solo marca cifras y acciones; nunca fondos.
 
@@ -36,9 +62,12 @@ Sin degradados. El azul tinta solo marca cifras y acciones; nunca fondos.
 - **Geist Mono** solo para datos medidos: gramos, temperatura, tiempos y fichas técnicas.
 
 ## Reglas de foto (para las próximas sesiones)
-- Dejar **una zona limpia** (pasto, pared, mesa) de al menos un tercio de la foto para el
-  texto. Los recortes actuales del feed tienen poco aire; por eso el texto de la maqueta
-  de la Chemex es más chico.
+- Encuadrar **más abierto**: el producto completo, con su báscula o base, ocupando como
+  máximo unos dos tercios del alto, con aire en los cuatro lados.
+- Dejar **una zona lisa** (pared, pasto, mesa) de al menos un tercio de la foto para el
+  texto, sin hojas ni objetos.
+- Las capturas del feed actual no sirven para publicar: están recortadas al ras (la báscula
+  del vaso queda a 14 px del borde inferior). Hacen falta los archivos originales.
 - Mantener el estilo que ya funciona: equipo negro sobre madera cálida o al aire libre.
 - Texto dentro de x = 60…1020 px: la cuadrícula del perfil recorta el post 4:5 a 3:4.
 - Nunca imágenes generadas con IA.
