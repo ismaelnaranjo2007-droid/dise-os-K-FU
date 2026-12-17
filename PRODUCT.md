@@ -24,11 +24,15 @@ WhatsApp to buy.
 
 ## Positioning
 Specialty coffee gear that is accessible in price and available locally in Ecuador.
+Current Instagram bio line: "Coffee gear accesible para todos".
 _[open: confirmed differentiator vs. other local sellers, e.g. curation, advice,
 delivery, warranty]_
 
 ## Operating Context
-- Sales flow: Instagram (@kafucoffeegear) → catalog/prices → order closed on WhatsApp.
+- Sales flow: Instagram (@kafucoffeegear) → catalog/prices → order closed on WhatsApp
+  (link in bio: wa.me/c/593980968962).
+- Ships to all of Ecuador (stated in the bio).
+- Has exhibited at Global Coffee Fair (Quito) with its own stand.
 - Main surfaces today: Instagram feed posts, carousels, stories and reels covers.
 - Prices are in USD.
 - No website for now.
@@ -50,7 +54,12 @@ delivery, warranty]_
 
 ## Evidence on Hand
 - Logo: `brand/logo/` (PDF, SVG, PNG).
-- Product photos: exist, owned by the brand. _[to be added to the repo]_
+- Product photos: exist, owned by the brand. Style seen on the feed: black gear on warm
+  wood with green plants, or outdoors on grass. Original files _[to be added to the repo]_;
+  `brand/referencias/` only holds low-res screenshots of the feed.
+- Products seen on the feed: Chemex, French press, gooseneck kettles (electric and
+  stovetop), moka pot, WDT tool, 58 mm dosing cup, scales, metal filter, tumbler,
+  glass cup with straw, "Kit 8 en 1" (made in collaboration with Kafu).
 - Price list: exists. _[to be added to the repo]_
 - No customer reviews or testimonials available: do not fabricate them.
 
