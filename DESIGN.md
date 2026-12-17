@@ -203,6 +203,11 @@ Rejilla de 2 × 2: cifra en Geist Mono 96px con unidad en Poppins, descripción 
 Eje horizontal de 3px con puntos de 25px en azul tinta; tiempos en Geist Mono 48px azul y
 cantidad debajo, alternando arriba y abajo del eje.
 
+### Pasos
+Lista numerada para guías: número en Geist Mono 44px azul tinta, verbo en Poppins 600
+40px y una línea de 26px en gris de apoyo; filas separadas por líneas de 2px en carbón,
+30px de relleno vertical. Hasta 4 pasos por lámina.
+
 ### Llamado a WhatsApp
 "Pídelo por **WhatsApp**" o "Escríbenos por **WhatsApp**", label 26px; solo "WhatsApp" en
 azul tinta 600.
