@@ -209,7 +209,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
   const productos = [
     { id:"tetera", nombre:"Tetera eléctrica cuello de cisne", cat:"Filtrado", img:"tetera",
       uso:"Vierte con control y a la temperatura justa para tus métodos de filtrado.",
-      ficha:[["Tipo","Eléctrica"],["Pico","Cuello de cisne"],["Temperatura","Controlable"],["Capacidad","1 litro"]], precio:null },
+      ficha:[["Tipo","Eléctrica"],["Pico","Cuello de cisne"],["Temperatura","Controlable"],["Capacidad","1 litro"]], precio:129.99 },
     { id:"kit-espresso", nombre:"Kit de accesorios espresso", cat:"Espresso", img:"kit-espresso",
       uso:"Las piezas para preparar la pastilla y servir un espresso parejo.",
       ficha:[["Incluye","Tamper, distribuidor, WDT"],["Además","Anillo, malla, brocha, aguja"],["Color","Negro"],["Medida","Por confirmar"]], precio:null },
@@ -228,7 +228,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
   ];
 
   const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-  const precio = p => p == null ? "$ —" : "$" + p.toFixed(2);
+  const precio = p => p == null ? "$ —" : "$" + p.toFixed(2).replace(".", ",");
   const wa = p => `https://wa.me/${WA}?text=${encodeURIComponent(`Hola Kafu, me interesa: ${p.nombre}`)}`;
 
   const grid = document.querySelector(".grid");
