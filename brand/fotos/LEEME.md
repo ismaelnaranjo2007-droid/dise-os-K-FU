@@ -16,3 +16,4 @@ frasco-hermetico-1 y por-identificar-blanco-1 (producto sin confirmar).
 Los nombres son provisionales hasta que la marca los confirme.
 Tercera entrega (2026-12-18): tetera-cuello-cisne-exterior-1 (2000×1333, exterior sobre pasto).
 Cuarta entrega (2026-12-18): dripper-origami-1…10 (dripper tipo origami de cerámica, negro/azul/rojo).
+Quinta entrega (2026-12-18): portafiltro-4 (1333×2000, portafiltro con mango de madera completo; reemplaza a 1–3 en el catálogo).
