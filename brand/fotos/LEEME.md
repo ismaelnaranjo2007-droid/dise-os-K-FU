@@ -18,3 +18,4 @@ Tercera entrega (2026-12-18): tetera-cuello-cisne-exterior-1 (2000×1333, exteri
 Cuarta entrega (2026-12-18): dripper-origami-1…10 (dripper tipo origami de cerámica, negro/azul/rojo).
 Quinta entrega (2026-12-18): portafiltro-4 (1333×2000, portafiltro con mango de madera completo; reemplaza a 1–3 en el catálogo).
 Sexta entrega (2026-12-18): kit-spray-1, anillo-dosificador-negro-1, anillo-dosificador-plateado-1, base-tampeo-1, base-tampeo-doble-1, wdt-retractil-1/2, wdt-base-1/2, balanza-brew-scale-1, tomatodo-1, kit-barista-8en1-1, v60-armable-1/2, vaso-dosificador-1, tamper-simple-1, balanza-brewscale-2-1 y tazas-cata-1 (tazas de cata). Las fotos 44–50 son de baja resolución (437–600 px).
+Séptima entrega (2026-12-18): tazas-cata-blancas-1 (tazas de cata blancas apiladas sobre balanza).
