@@ -87,7 +87,24 @@
     },
     "shadows": [],
     "motion": [],
-    "breakpoints": []
+    "breakpoints": [],
+    "formats": {
+      "historia": {
+        "size": "1080x1920",
+        "safeZone": {
+          "x": [
+            60,
+            1020
+          ],
+          "y": [
+            250,
+            1580
+          ]
+        },
+        "checker": "design/tools/render-historia.js",
+        "approved": "2026-12-18"
+      }
+    }
   },
   "components": [
     {

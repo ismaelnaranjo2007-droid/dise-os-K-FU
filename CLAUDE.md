@@ -35,4 +35,5 @@ El contexto de marketing que leen las skills de marketing está en
 `PRODUCT.md` es el contexto de producto de la skill `impeccable` (`/impeccable ...`).
 `DESIGN.md` es el sistema visual aprobado (tokens en el frontmatter, reglas en el cuerpo;
 extensión en `.impeccable/design.json`). Toda pieza nueva se renderiza con
-`node design/tools/render-instagram.js <archivo.html> <carpeta>` y se publica solo con 0 fallas.
+`node design/tools/render-instagram.js <archivo.html> <carpeta>` (historias 9:16:
+`node design/tools/render-historia.js <archivo.html> <carpeta>`) y se publica solo con 0 fallas.

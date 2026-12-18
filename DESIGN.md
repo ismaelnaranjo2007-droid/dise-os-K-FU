@@ -60,6 +60,10 @@ components:
     backgroundColor: "{colors.blanco}"
     textColor: "{colors.carbon-kafu}"
     size: "1080x1350"
+  historia:
+    backgroundColor: "{colors.blanco}"
+    textColor: "{colors.carbon-kafu}"
+    size: "1080x1920"
   lamina-diseno-oscura:
     backgroundColor: "{colors.carbon-kafu}"
     textColor: "{colors.blanco}"
@@ -97,7 +101,8 @@ generadas con IA, degradados, texto dentro de recuadros sobre la foto, fotos den
 marcos, vocabulario de "barato" y descripciones exageradas.
 
 **Key Characteristics:**
-- Formato 4:5 (1080 × 1350). Dos tipos de lámina y nada más.
+- Formato 4:5 (1080 × 1350) para publicaciones y 9:16 (1080 × 1920) para historias. Dos tipos
+  de lámina y nada más.
 - Foto real a sangre; texto directo sobre zona lisa y de alto contraste.
 - Lámina de diseño blanca, sin cuadrícula ni decoración.
 - Poppins para palabras, Geist Mono solo para datos medidos.
@@ -222,6 +227,15 @@ de modo que al deslizar se ven continuas; ahí terminan en otro punto con el nom
 (Poppins 600 34px) y una descripción corta (24px, gris de apoyo). Solo tramos horizontales
 y verticales.
 
+### Historia (9:16)
+Aprobada el 2026-12-18 (historias de Navidad, `design/publicaciones/historia-regalo.html`).
+Las mismas dos láminas a 1080 × 1920, con las mismas reglas de producto y texto. Zona segura
+de texto: x 60…1020, y 250…1580 (arriba va el perfil y abajo la barra de respuesta). Título
+display arriba (top 300px), logo de 170px a la izquierda en y 1440 y llamado a la derecha a
+la misma altura. Los stickers (encuesta, enlace) se ponen en la app, en un espacio libre
+reservado en la lámina; en la vista de trabajo se marca con una línea punteada que no se
+exporta. Se verifica con `node design/tools/render-historia.js <archivo.html> <carpeta>`.
+
 ### Llamado a WhatsApp
 "Pídelo por **WhatsApp**" o "Escríbenos por **WhatsApp**", label 26px; solo "WhatsApp" en
 azul tinta 600.
@@ -231,7 +245,8 @@ azul tinta 600.
 - **Do** usar fotos reales originales (`brand/fotos/`), nunca capturas del feed.
 - **Do** escribir sobre zonas lisas medidas: carbón sobre la madera (≈5,5:1) o sobre pared
   blanca.
-- **Do** renderizar con `node design/tools/render-instagram.js <archivo.html> <carpeta>` y
+- **Do** renderizar con `node design/tools/render-instagram.js <archivo.html> <carpeta>`
+  (historias: `render-historia.js`) y
   publicar solo piezas con 0 fallas.
 - **Do** mantener una idea por lámina y como máximo 4 datos en la ficha.
 - **Do** marcar como "Por confirmar" lo que no esté confirmado.

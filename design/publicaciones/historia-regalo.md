@@ -4,7 +4,7 @@
 `node design/tools/render-historia.js design/publicaciones/historia-regalo.html design/publicaciones/historia-regalo`
 (0 fallas). Listas para subir: `historia-regalo-listo/`.
 
-Formato 9:16 propuesto como extensión del sistema (mismos colores, tipografías y reglas). Zona segura de
+Formato 9:16 aprobado en DESIGN.md (Historia) (mismos colores, tipografías y reglas). Zona segura de
 historias: texto en y 250…1580 (arriba va el perfil y abajo la barra de respuesta).
 
 | # | Historia | Contenido | Sticker en la app |
