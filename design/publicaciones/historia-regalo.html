@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Kafu — Historias de Navidad</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  /* Historias 9:16 (1080 × 1920) con el sistema "La hoja del barista" (DESIGN.md).
+     Zona segura de historias: texto dentro de x 108…972 y y 250…1580 (arriba va el perfil
+     y abajo la barra de respuesta de Instagram). Los stickers se agregan en la app. */
+  :root { --carbon: #2C303A; --blanco: #FFFFFF; --tinta: #2142C4; --suave: #6B6F78; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #d9d9d6; padding: 60px; font-family: Poppins, sans-serif; color: var(--carbon); }
+  .fila { display: flex; gap: 60px; }
+  .frame { width: 1080px; height: 1920px; position: relative; overflow: hidden; flex: none; }
+  .logo svg { display: block; width: 100%; height: auto; }
+  .abs { position: absolute; }
+  .dis { background: var(--blanco); }
+  .dis .logo { left: 108px; top: 1440px; width: 170px; }
+  .grande { left: 108px; font: 600 112px/0.98 Poppins; letter-spacing: -0.04em; }
+  .grande em { font-style: normal; color: var(--tinta); }
+  .apoyo { left: 108px; font: 400 36px/1.4 Poppins; color: var(--suave); max-width: 800px; }
+  .apoyo b { font-weight: 500; color: var(--carbon); }
+  .accion { right: 108px; font: 500 30px/1 Poppins; text-align: right; }
+  .accion b { color: var(--tinta); font-weight: 600; }
+  /* Espacio reservado para el sticker (no se exporta: solo guía en la vista de trabajo) */
+  .sticker { left: 108px; right: 108px; border: 3px dashed #B4B8C0; display: flex; align-items: center; justify-content: center;
+             font: 500 22px/1 "Geist Mono"; letter-spacing: .06em; text-transform: uppercase; color: #B4B8C0; }
+  .exportar .sticker { display: none; }
+  .foto-lam { background: var(--carbon); }
+  .foto-lam > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .foto-lam h1 { left: 108px; font: 600 88px/1.02 Poppins; letter-spacing: -0.03em; color: var(--carbon); }
+  .foto-lam p { left: 112px; font: 500 34px/1.35 Poppins; color: var(--carbon); }
+</style>
+</head>
+<body>
+<div class="fila">
+
+  <!-- 1. Pregunta con encuesta: el sticker "Sí / Todavía no" se pone en la app, en el espacio punteado. -->
+  <section class="frame dis" id="h1-pregunta">
+    <div class="abs bloque grande" style="top:300px;">¿Ya tienes el<br>regalo de quien<br>ama el <em>café</em>?</div>
+    <div class="abs sticker" style="top:760px; height:300px;">Encuesta: Sí / Todavía no</div>
+    <p class="abs bloque apoyo" style="top:1140px;">Si todavía no, te ayudamos a elegir. Mira las ideas en nuestra publicación.</p>
+    <div class="abs logo">{{LOGO_COMPLETO}}</div>
+  </section>
+
+  <!-- 2. Foto: dripper-origami-10.jpg a 1280 × 1920, centrada (100 px recortados por lado). -->
+  <section class="frame foto-lam" id="h2-foto" data-producto="99,693,967,1262">
+    <img src="../../brand/fotos/dripper-origami-10.jpg" alt="Tres drippers tipo origami de cerámica, azul, negro y rojo, sobre la mesa">
+    <h1 class="abs bloque" style="top:1326px; font-size:80px;">Un regalo para<br>cada cafetero</h1>
+    <p class="abs bloque" style="top:1538px; font-size:30px;">Envío en 24 a 48 horas a todo Ecuador.</p>
+  </section>
+
+  <!-- 3. Cierre: sticker de enlace al catálogo en el espacio punteado. -->
+  <section class="frame dis" id="h3-cierre">
+    <div class="abs bloque grande" style="top:300px;">¿No sabes<br>cuál <em>elegir</em>?</div>
+    <p class="abs bloque apoyo" style="top:600px;">Cuéntanos qué café le gusta y te ayudamos a escoger su regalo.</p>
+    <div class="abs sticker" style="top:820px; height:220px;">Enlace al catálogo</div>
+    <p class="abs bloque apoyo" style="top:1120px;"><b>Envío en 24 a 48 horas</b><br>a todo Ecuador.</p>
+    <div class="abs logo">{{LOGO_COMPLETO}}</div>
+    <p class="abs bloque accion" style="top:1466px;">Escríbenos por <b>WhatsApp</b></p>
+  </section>
+</div>
+</body>
+</html>
