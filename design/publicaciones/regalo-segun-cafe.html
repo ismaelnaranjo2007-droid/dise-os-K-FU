@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Kafu — El regalo según cómo toma su café</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  /* Sistema "La hoja del barista" (DESIGN.md). Lo verifica design/tools/render-instagram.js. */
+  :root { --carbon: #2C303A; --blanco: #FFFFFF; --tinta: #2142C4; --suave: #6B6F78; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #d9d9d6; padding: 60px; font-family: Poppins, sans-serif; color: var(--carbon); }
+  .fila { display: flex; gap: 60px; margin-bottom: 60px; }
+  .frame { width: 1080px; height: 1350px; position: relative; overflow: hidden; flex: none; }
+  .logo svg { display: block; width: 100%; height: auto; }
+  .abs { position: absolute; }
+
+  /* Lámina de foto: título y línea en carbón sobre la madera, debajo del producto */
+  .foto-lam { background: var(--carbon); }
+  .foto-lam > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .foto-lam h1 { left: 108px; font: 600 88px/1.02 Poppins; letter-spacing: -0.03em; color: var(--carbon); }
+  .foto-lam p { left: 112px; font: 500 30px/1.35 Poppins; color: var(--carbon); }
+
+  /* Lámina de diseño */
+  .dis { background: var(--blanco); }
+  .dis .logo { left: 108px; bottom: 96px; width: 150px; }
+  .dis .accion { right: 108px; bottom: 104px; font: 500 26px/1 Poppins; text-align: right; }
+  .dis .accion b { color: var(--tinta); font-weight: 600; }
+  .dis .grande { left: 108px; top: 132px; font: 600 112px/0.98 Poppins; letter-spacing: -0.04em; }
+  .dis .grande em { font-style: normal; color: var(--tinta); }
+  .dis .apoyo { left: 108px; font: 400 32px/1.4 Poppins; color: var(--suave); max-width: 720px; }
+  .dis .apoyo b { font-weight: 500; color: var(--carbon); }
+</style>
+</head>
+<body>
+<!-- Carrusel para pauta de Navidad: el regalo según cómo toma su café.
+     1 portada (pregunta), 2–5 un perfil por foto con sugerencia de producto, 6 cierre a WhatsApp.
+     Sin precios (regla de DESIGN.md). -->
+<div class="fila">
+
+  <section class="frame dis" id="1-portada">
+    <div class="abs bloque grande">¿Qué le<br>regalo a<br>alguien que<br>ama el <em>café</em>?</div>
+    <p class="abs bloque apoyo" style="top:700px;">Ideas de regalo para esta Navidad, según cómo prepara su café.</p>
+    <div class="abs logo">{{LOGO_COMPLETO}}</div>
+    <p class="abs bloque accion">Desliza →</p>
+  </section>
+
+  <!-- estacion-espresso-1.jpg desplazada 162 px (60 %), mismas medidas aprobadas en guia-espresso. -->
+  <section class="frame foto-lam" id="2-espresso" data-producto="210,325,909,950">
+    <img src="../../brand/fotos/estacion-espresso-1.jpg" alt="Estación de espresso con portafiltro, tamper y accesorios sobre la mesa" style="object-position: center 60%;">
+    <h1 class="abs bloque" style="top:1040px;">Si toma espresso</h1>
+    <p class="abs bloque" style="top:1184px;">Estación de espresso, WDT o tamper.</p>
+  </section>
+</div>
+
+<div class="fila">
+
+  <!-- dripper-origami-1.jpg desplazada 270 px (100 %). -->
+  <section class="frame foto-lam" id="3-filtrado" data-producto="340,320,750,716">
+    <img src="../../brand/fotos/dripper-origami-1.jpg" alt="Drippers tipo origami de cerámica negro y rojo apilados sobre la mesa" style="object-position: center 100%;">
+    <h1 class="abs bloque" style="top:800px;">Si prepara filtrado</h1>
+    <p class="abs bloque" style="top:944px;">Dripper origami, V60 o Chemex.</p>
+  </section>
+
+  <!-- tomatodo-1.jpg desplazada 202 px (75 %). -->
+  <section class="frame foto-lam" id="4-camino" data-producto="308,184,768,936">
+    <img src="../../brand/fotos/tomatodo-1.jpg" alt="Tomatodo negro con tapa sobre la mesa" style="object-position: center 75%;">
+    <h1 class="abs bloque" style="top:1004px;">Si lo toma en<br>el camino</h1>
+    <p class="abs bloque" style="top:1238px;">Tomatodo personalizado.</p>
+  </section>
+</div>
+
+<div class="fila">
+
+  <!-- prensa-francesa-1.jpg desplazada 270 px (100 %); el rectángulo incluye la balanza de abajo. -->
+  <section class="frame foto-lam" id="5-empieza" data-producto="284,130,864,1064">
+    <img src="../../brand/fotos/prensa-francesa-1.jpg" alt="Prensa francesa de vidrio sobre una balanza en la mesa" style="object-position: center 100%;">
+    <h1 class="abs bloque" style="top:1126px; font-size:72px;">Si recién empieza</h1>
+    <p class="abs bloque" style="top:1246px; font-size:28px;">Prensa francesa o moka italiana.</p>
+  </section>
+
+  <section class="frame dis" id="6-cierre">
+    <div class="abs bloque grande">¿No sabes<br>cuál <em>elegir</em>?</div>
+    <p class="abs bloque apoyo" style="top:420px;">Cuéntanos qué café le gusta y te ayudamos a escoger su regalo.</p>
+    <p class="abs bloque apoyo" style="top:600px;"><b>Envío en 24 a 48 horas</b><br>a todo Ecuador.</p>
+    <div class="abs logo">{{LOGO_COMPLETO}}</div>
+    <p class="abs bloque accion">Escríbenos por <b>WhatsApp</b></p>
+  </section>
+</div>
+</body>
+</html>
