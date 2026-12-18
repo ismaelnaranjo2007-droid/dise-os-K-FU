@@ -11,7 +11,7 @@ En todas las láminas de foto el título va a 1118 px (80 px) y la línea a 1250
 | 2 | Foto `estacion-espresso-1` | "Si toma espresso" · Estación de espresso, WDT o tamper. |
 | 3 | Foto `dripper-origami-10` | "Si prepara filtrado" · Dripper origami o V60. |
 | 4 | Foto `tetera-electrica-2` | "Si es detallista" · Tetera eléctrica con control de temperatura. |
-| 5 | Foto `kit-barista-8en1-1` | Sin texto: el estuche llena la foto (sin zona lisa) y la foto es de baja resolución (437 × 655). Pendiente: foto del kit sobre la mesa para poner "Si viaja o acampa · Kit barista 8 en 1." |
+| 5 | Foto `balanza-brew-scale-1` | "Si mide cada gramo" · Balanza Brew Scale con temporizador. (Reemplaza al kit 8 en 1: su foto no tenía zona lisa y era de baja resolución.) |
 | 6 | Foto `cafetera-filtro-acero-1` | "Si recién empieza" · Cafetera Chemex. |
 | 7 | Diseño | "¿No sabes cuál elegir?" + ayuda por WhatsApp + envío en 24 a 48 horas |
 
