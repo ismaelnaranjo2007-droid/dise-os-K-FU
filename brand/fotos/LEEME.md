@@ -15,3 +15,4 @@ set-barra-1/2, filtro-papel-conico-1, filtro-papel-cuadrado-1, knockbox-cajon-1,
 frasco-hermetico-1 y por-identificar-blanco-1 (producto sin confirmar).
 Los nombres son provisionales hasta que la marca los confirme.
 Tercera entrega (2026-12-18): tetera-cuello-cisne-exterior-1 (2000×1333, exterior sobre pasto).
+Cuarta entrega (2026-12-18): dripper-origami-1…10 (dripper tipo origami de cerámica, negro/azul/rojo).
