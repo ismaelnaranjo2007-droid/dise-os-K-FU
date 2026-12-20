@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Salamandra's — direcciones visuales</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --noche: #0B0E16;
+    --marfil: #F4EEE3;
+    --papel: #F2ECE1;
+    --ambar: #E3B46E;
+    --selva: #24342B;
+    --gris-calido: #8A8275;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: #444; display: flex; flex-wrap: wrap; gap: 40px; padding: 40px; align-items: flex-start; }
+  .frame { position: relative; width: 1080px; height: 1350px; overflow: hidden; flex: none; }
+  .frame[data-formato="story"] { height: 1920px; }
+  .foto { position: absolute; display: block; object-fit: cover; }
+  .serif { font-family: 'Cormorant Garamond', serif; font-weight: 400; }
+  .sans { font-family: 'Jost', sans-serif; font-weight: 500; text-transform: uppercase; }
+  .bloque { position: absolute; }
+
+  /* Marca tipográfica provisional (hasta recibir el logo) */
+  .marca { text-align: center; line-height: 1; }
+  .marca .nombre { font-family: 'Cormorant Garamond', serif; font-size: 44px; letter-spacing: .16em; text-transform: uppercase; }
+  .marca .desc { font-family: 'Jost', sans-serif; font-size: 22px; letter-spacing: .42em; text-transform: uppercase; margin-top: 14px; padding-left: .42em; }
+
+  /* ── A · NOCHE: texto en el cielo negro de la foto ── */
+  #a-noche { background: #000; color: var(--marfil); }
+  #a-noche .foto { left: 0; top: 110px; width: 1080px; height: 1616px; }
+  #a-noche .marca { left: 0; right: 0; top: 76px; }
+  #a-noche .marca .desc { color: var(--ambar); }
+  #a-noche .titular { right: 72px; top: 240px; width: 560px; text-align: right; font-size: 66px; line-height: 1.04; }
+  #a-noche .titular em { color: var(--ambar); }
+  #a-noche .pie { left: 0; right: 0; bottom: 70px; text-align: center; font-size: 24px; letter-spacing: .3em; color: var(--marfil); text-shadow: 0 1px 12px rgba(0,0,0,.6); }
+  #a-noche .sombra-pie { position: absolute; left: 0; right: 0; bottom: 0; height: 260px; background: linear-gradient(to bottom, transparent, rgba(5,10,40,.75)); }
+
+  /* ── B · PAPEL: foto enmarcada sobre papel claro ── */
+  #b-papel { background: var(--papel); color: var(--selva); }
+  #b-papel .foto { left: 60px; top: 60px; width: 960px; height: 880px; object-position: 50% 30%; }
+  #b-papel .titular { left: 60px; right: 60px; top: 990px; text-align: center; font-size: 72px; line-height: 1; }
+  #b-papel .titular em { font-style: italic; }
+  #b-papel .regla { position: absolute; left: 510px; width: 60px; top: 1102px; height: 1px; background: var(--selva); opacity: .5; }
+  #b-papel .lugar { left: 0; right: 0; top: 1132px; text-align: center; font-size: 24px; letter-spacing: .3em; color: var(--gris-calido); }
+  #b-papel .marca { left: 0; right: 0; top: 1206px; }
+  #b-papel .marca .nombre { font-size: 34px; }
+  #b-papel .marca .desc { font-size: 22px; color: var(--gris-calido); margin-top: 10px; }
+
+  /* ── C · BANDA: foto completa + banda nocturna con el texto ── */
+  #c-banda { background: #000; color: var(--marfil); }
+  #c-banda .foto { left: 0; top: -150px; width: 1080px; height: 1616px; }
+  #c-banda .banda { position: absolute; left: 0; right: 0; bottom: 0; height: 340px; background: var(--noche); }
+  #c-banda .banda::before { content: ''; position: absolute; left: 0; right: 0; top: -120px; height: 120px; background: linear-gradient(to bottom, transparent, var(--noche)); }
+  #c-banda .marca { left: 0; right: 0; top: 80px; }
+  #c-banda .marca .desc { color: var(--ambar); }
+  #c-banda .titular { left: 90px; top: 1040px; width: 620px; font-size: 64px; line-height: 1.04; }
+  #c-banda .titular em { color: var(--ambar); }
+  #c-banda .detalle { right: 90px; top: 1052px; width: 260px; text-align: right; font-family: 'Jost', sans-serif; font-size: 23px; line-height: 1.6; letter-spacing: .12em; text-transform: uppercase; color: #CFC8BC; }
+  #c-banda .linea { position: absolute; left: 90px; right: 90px; top: 1226px; height: 1px; background: var(--ambar); opacity: .6; }
+  #c-banda .cta { left: 90px; top: 1244px; font-size: 22px; letter-spacing: .3em; color: var(--marfil); }
+</style>
+</head>
+<body>
+
+<!-- A · NOCHE -->
+<section class="frame" id="a-noche" data-formato="post">
+  <img class="foto" src="fotos/originales/01-piscina-noche-pergola.jpg" alt="">
+  <div class="sombra-pie"></div>
+  <div class="bloque marca" data-nombre="marca"><div class="nombre">Salamandra’s</div><div class="desc">Hostería y Spa</div></div>
+  <h1 class="bloque titular serif">Cuando cae la noche,<br>el agua <em>se enciende.</em></h1>
+  <p class="bloque pie sans">Tena · Napo</p>
+</section>
+
+<!-- B · PAPEL -->
+<section class="frame" id="b-papel" data-formato="post">
+  <img class="foto" src="fotos/recortes/03-piscina-dia-sin-pierna.jpg" alt="">
+  <h1 class="bloque titular serif">Un día de sol, <em>sin prisa.</em></h1>
+  <div class="regla"></div>
+  <p class="bloque lugar sans">Tena · Napo · Amazonía</p>
+  <div class="bloque marca" data-nombre="marca"><div class="nombre">Salamandra’s</div><div class="desc">Hostería y Spa</div></div>
+</section>
+
+<!-- C · BANDA -->
+<section class="frame" id="c-banda" data-formato="post">
+  <img class="foto" src="fotos/originales/02-piscina-noche-palmeras.jpg" alt="">
+  <div class="banda"></div>
+  <div class="bloque marca" data-nombre="marca"><div class="nombre">Salamandra’s</div><div class="desc">Hostería y Spa</div></div>
+  <h1 class="bloque titular serif">Bajo las palmeras, la noche <em>va más despacio.</em></h1>
+  <p class="bloque detalle">Piscina<br>Spa<br>Descanso</p>
+  <div class="linea"></div>
+  <p class="bloque cta sans">Reserva por mensaje directo · Tena, Napo</p>
+</section>
+
+</body>
+</html>
