@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Salamandra's — serie C (banda nocturna)</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root { --noche: #0B0E16; --marfil: #F4EEE3; --ambar: #E3B46E; --niebla: #CFC8BC; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: #444; display: flex; flex-wrap: wrap; gap: 40px; padding: 40px; align-items: flex-start; }
+
+  /* Estructura común: foto arriba, banda nocturna abajo con titular, detalle y llamada */
+  .frame { position: relative; width: 1080px; height: 1350px; overflow: hidden; flex: none; background: #000; color: var(--marfil);
+           --banda: 340px; --pad: 90px; }
+  .frame[data-formato="story"] { height: 1920px; --banda: 600px; }
+  .foto { position: absolute; left: 0; width: 1080px; object-fit: cover; display: block; }
+  .banda { position: absolute; left: 0; right: 0; bottom: 0; height: var(--banda); background: var(--noche); }
+  .banda::before { content: ''; position: absolute; left: 0; right: 0; top: -140px; height: 140px; background: linear-gradient(to bottom, rgba(11,14,22,0), var(--noche)); }
+  .bloque { position: absolute; }
+  .marca { left: 0; right: 0; top: 80px; text-align: center; line-height: 1; }
+  .marca .nombre { font-family: 'Cormorant Garamond', serif; font-size: 44px; letter-spacing: .16em; text-transform: uppercase; }
+  .marca .desc { font-family: 'Jost', sans-serif; font-weight: 500; font-size: 22px; letter-spacing: .42em; padding-left: .42em; text-transform: uppercase; margin-top: 14px; color: var(--ambar); }
+  .titular { left: var(--pad); width: 640px; top: 1040px; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 64px; line-height: 1.04; }
+  .titular { text-wrap: balance; }
+  .titular em { color: var(--ambar); }
+  .detalle { right: var(--pad); top: 1052px; width: 240px; text-align: right; font-family: 'Jost', sans-serif; font-weight: 500; font-size: 23px; line-height: 1.6; letter-spacing: .12em; text-transform: uppercase; color: var(--niebla); }
+  .linea { position: absolute; left: var(--pad); right: var(--pad); top: 1226px; height: 1px; background: var(--ambar); opacity: .6; }
+  .cta { left: var(--pad); top: 1244px; font-family: 'Jost', sans-serif; font-weight: 500; font-size: 22px; letter-spacing: .3em; text-transform: uppercase; }
+
+  /* Historia 9:16: Instagram tapa ~250 px arriba y abajo; todo el texto vive entre 250 y 1670 */
+  .frame[data-formato="story"] .marca { top: 280px; }
+  .frame[data-formato="story"] .titular { top: 1330px; width: 860px; font-size: 72px; }
+  .frame[data-formato="story"] .detalle { left: var(--pad); right: auto; width: auto; top: 1544px; text-align: left; line-height: 1; }
+  .frame[data-formato="story"] .detalle br { display: none; }
+  .frame[data-formato="story"] .detalle span:not(:first-child)::before { content: '·'; margin: 0 .7em; color: var(--ambar); }
+  .frame[data-formato="story"] .linea { top: 1604px; }
+  .frame[data-formato="story"] .cta { top: 1626px; }
+
+  /* Encuadre de cada foto */
+  .f-palmeras { top: -150px; height: 1616px; }
+  .f-pergola  { top: -110px; height: 1616px; }
+  .f-dia      { top: 0; height: 1100px; object-position: 50% 0; }
+  [data-formato="story"] .f-palmeras { top: 0; height: 1560px; object-position: 50% 30%; }
+  [data-formato="story"] .f-pergola  { top: 0; height: 1560px; object-position: 50% 10%; }
+  [data-formato="story"] .f-dia      { top: 0; height: 1560px; object-position: 30% 0; }
+
+  /* La foto de día tiene cielo claro: se cierra arriba con la misma banda nocturna,
+     así la marca conserva sus colores y queda fuera de las hojas de la palmera */
+  .techo { position: absolute; left: 0; right: 0; top: 0; height: 210px; background: var(--noche); }
+  .techo::after { content: ''; position: absolute; left: 0; right: 0; bottom: -90px; height: 90px; background: linear-gradient(to top, rgba(11,14,22,0), var(--noche)); }
+  [data-formato="story"] .techo { height: 400px; }
+  .dia .f-dia { top: 150px; height: 950px; object-position: 50% 8%; }
+  [data-formato="story"].dia .f-dia { top: 300px; height: 1300px; object-position: 30% 0; }
+</style>
+</head>
+<body>
+
+<!-- ───────── POSTS 4:5 ───────── -->
+<section class="frame" id="c1-palmeras-post" data-formato="post">
+  <img class="foto f-palmeras" src="fotos/originales/02-piscina-noche-palmeras.jpg" alt="">
+  <div class="banda"></div>
+  <div class="bloque marca" data-nombre="marca"><div class="nombre">Salamandra’s</div><div class="desc">Hostería y Spa</div></div>
+  <h1 class="bloque titular">Bajo las palmeras, la noche <em>va más despacio.</em></h1>
+  <p class="bloque detalle"><span>Piscina</span><br><span>Spa</span><br><span>Descanso</span></p>
+  <div class="linea"></div>
+  <p class="bloque cta">Reserva por mensaje directo · Tena, Napo</p>
+</section>
+
+<section class="frame" id="c2-pergola-post" data-formato="post">
+  <img class="foto f-pergola" src="fotos/originales/01-piscina-noche-pergola.jpg" alt="">
+  <div class="banda"></div>
+  <div class="bloque marca" data-nombre="marca"><div class="nombre">Salamandra’s</div><div class="desc">Hostería y Spa</div></div>
+  <h1 class="bloque titular">Cuando cae la noche, el agua <em>se enciende.</em></h1>
+  <p class="bloque detalle"><span>Piscina</span><br><span>Pérgola</span><br><span>Spa</span></p>
+  <div class="linea"></div>
+  <p class="bloque cta">Reserva por mensaje directo · Tena, Napo</p>
+</section>
+
+<section class="frame dia" id="c3-dia-post" data-formato="post">
+  <img class="foto f-dia" src="fotos/recortes/03-piscina-dia-sin-pierna.jpg" alt="">
+  <div class="techo"></div>
+  <div class="banda"></div>
+  <div class="bloque marca" data-nombre="marca"><div class="nombre">Salamandra’s</div><div class="desc">Hostería y Spa</div></div>
+  <h1 class="bloque titular">El sol de la Amazonía, <em>a la orilla del agua.</em></h1>
+  <p class="bloque detalle"><span>Piscina</span><br><span>Sol</span><br><span>Descanso</span></p>
+  <div class="linea"></div>
+  <p class="bloque cta">Reserva por mensaje directo · Tena, Napo</p>
+</section>
+
+<!-- ───────── HISTORIAS 9:16 ───────── -->
+<section class="frame" id="c1-palmeras-story" data-formato="story">
+  <img class="foto f-palmeras" src="fotos/originales/02-piscina-noche-palmeras.jpg" alt="">
+  <div class="banda"></div>
+  <div class="bloque marca" data-nombre="marca"><div class="nombre">Salamandra’s</div><div class="desc">Hostería y Spa</div></div>
+  <h1 class="bloque titular">Bajo las palmeras, la noche <em>va más despacio.</em></h1>
+  <p class="bloque detalle"><span>Piscina</span><br><span>Spa</span><br><span>Descanso</span></p>
+  <div class="linea"></div>
+  <p class="bloque cta">Reserva por mensaje directo · Tena, Napo</p>
+</section>
+
+<section class="frame" id="c2-pergola-story" data-formato="story">
+  <img class="foto f-pergola" src="fotos/originales/01-piscina-noche-pergola.jpg" alt="">
+  <div class="banda"></div>
+  <div class="bloque marca" data-nombre="marca"><div class="nombre">Salamandra’s</div><div class="desc">Hostería y Spa</div></div>
+  <h1 class="bloque titular">Cuando cae la noche, el agua <em>se enciende.</em></h1>
+  <p class="bloque detalle"><span>Piscina</span><br><span>Pérgola</span><br><span>Spa</span></p>
+  <div class="linea"></div>
+  <p class="bloque cta">Reserva por mensaje directo · Tena, Napo</p>
+</section>
+
+<section class="frame dia" id="c3-dia-story" data-formato="story">
+  <img class="foto f-dia" src="fotos/recortes/03-piscina-dia-sin-pierna.jpg" alt="">
+  <div class="techo"></div>
+  <div class="banda"></div>
+  <div class="bloque marca" data-nombre="marca"><div class="nombre">Salamandra’s</div><div class="desc">Hostería y Spa</div></div>
+  <h1 class="bloque titular">El sol de la Amazonía, <em>a la orilla del agua.</em></h1>
+  <p class="bloque detalle"><span>Piscina</span><br><span>Sol</span><br><span>Descanso</span></p>
+  <div class="linea"></div>
+  <p class="bloque cta">Reserva por mensaje directo · Tena, Napo</p>
+</section>
+
+</body>
+</html>
