@@ -18,7 +18,7 @@ Escríbenos por mensaje directo y te ayudamos con tu reserva.
 
 ## 3 · Banderines (`c3-banderines-post`, `c3-banderines-story`)
 Tena de noche, desde el agua. 🌙
-Piscina iluminada, terraza bajo la pérgola y spa para cerrar el día.
+Piscina nocturna y spa para cerrar el día.
 
 Reserva por mensaje directo.
 
