@@ -41,6 +41,12 @@
   [data-formato="story"] .f-palmeras { top: 0; height: 1560px; object-position: 50% 30%; }
   [data-formato="story"] .f-pergola  { top: 200px; height: 1460px; object-position: 50% 0; }
 
+  /* Foto horizontal 16:9 (banderines): se expande hacia arriba con el cielo negro
+     y hacia abajo con la banda; los bordes se funden para que no se note el corte */
+  .f-banderines { top: 230px; height: 760px; object-position: 22% 50%;
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 70px, #000 calc(100% - 90px), transparent 100%);
+            mask-image: linear-gradient(to bottom, transparent 0, #000 70px, #000 calc(100% - 90px), transparent 100%); }
+  [data-formato="story"] .f-banderines { top: 430px; height: 900px; object-position: 18% 50%; }
 </style>
 </head>
 <body>
@@ -66,6 +72,16 @@
   <p class="bloque cta">Reserva por mensaje directo</p>
 </section>
 
+<section class="frame" id="c3-banderines-post" data-formato="post">
+  <img class="foto f-banderines" src="fotos/originales/04-piscina-noche-banderines.webp" alt="">
+  <div class="banda"></div>
+  <img class="bloque logo" data-nombre="logo" src="marca/salamandras-logo-marfil.png" alt="Salamandra’s Hostería · Tena - Napo">
+  <h1 class="bloque titular">Tena de noche,<br><em>desde el agua.</em></h1>
+  <p class="bloque detalle"><span>Piscina</span><br><span>Terraza</span><br><span>Spa</span></p>
+  <div class="linea"></div>
+  <p class="bloque cta">Reserva por mensaje directo</p>
+</section>
+
 <!-- ───────── HISTORIAS 9:16 ───────── -->
 <section class="frame" id="c1-palmeras-story" data-formato="story">
   <img class="foto f-palmeras" src="fotos/originales/02-piscina-noche-palmeras.jpg" alt="">
@@ -83,6 +99,16 @@
   <img class="bloque logo" data-nombre="logo" src="marca/salamandras-logo-marfil.png" alt="Salamandra’s Hostería · Tena - Napo">
   <h1 class="bloque titular">Cuando cae la noche, el agua <em>se enciende.</em></h1>
   <p class="bloque detalle"><span>Piscina</span><br><span>Pérgola</span><br><span>Spa</span></p>
+  <div class="linea"></div>
+  <p class="bloque cta">Reserva por mensaje directo</p>
+</section>
+
+<section class="frame" id="c3-banderines-story" data-formato="story">
+  <img class="foto f-banderines" src="fotos/originales/04-piscina-noche-banderines.webp" alt="">
+  <div class="banda"></div>
+  <img class="bloque logo" data-nombre="logo" src="marca/salamandras-logo-marfil.png" alt="Salamandra’s Hostería · Tena - Napo">
+  <h1 class="bloque titular">Tena de noche,<br><em>desde el agua.</em></h1>
+  <p class="bloque detalle"><span>Piscina</span><br><span>Terraza</span><br><span>Spa</span></p>
   <div class="linea"></div>
   <p class="bloque cta">Reserva por mensaje directo</p>
 </section>

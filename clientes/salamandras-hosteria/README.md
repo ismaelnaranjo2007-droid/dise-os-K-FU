@@ -4,7 +4,7 @@ Cliente aparte de Kafu: **no** usa la identidad ni el sistema visual de Kafu.
 
 - `fotos/originales/` — fotos tal como llegaron. **Descartada:** `03-piscina-dia-palmera` (tanques de agua). `fotos/recortes/` — recortes de trabajo.
 - `direcciones.html` — tres direcciones visuales propuestas. **Elegida: C · Banda nocturna.**
-- `serie-c.html` — serie aprobada: 2 posts 4:5 + 2 historias 9:16 (palmeras y pérgola). Textos en `serie-c-textos.md`.
+- `serie-c.html` — serie aprobada: 3 posts 4:5 + 3 historias 9:16 (palmeras, pérgola y banderines; esta última es horizontal 16:9 expandida arriba con el cielo y abajo con la banda). Textos en `serie-c-textos.md`.
 - Render y verificación: `node clientes/salamandras-hosteria/tools/render.js <archivo.html>`
   (post 1080×1350, story 1080×1920; se entrega solo con 0 fallas).
 

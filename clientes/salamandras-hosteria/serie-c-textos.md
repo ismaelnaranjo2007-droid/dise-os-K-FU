@@ -16,5 +16,11 @@ Luces cálidas en la pérgola, la piscina encendida y el clima de Tena a tu favo
 
 Escríbenos por mensaje directo y te ayudamos con tu reserva.
 
+## 3 · Banderines (`c3-banderines-post`, `c3-banderines-story`)
+Tena de noche, desde el agua. 🌙
+Piscina iluminada, terraza bajo la pérgola y spa para cerrar el día.
+
+Reserva por mensaje directo.
+
 ## Hashtags (los mismos para toda la serie, elegir 5–8)
 #Tena #Napo #AmazoníaEcuatoriana #HosteríaEnTena #SpaEnTena #TurismoEcuador #ViajaPrimeroEcuador #EcuadorAmaLaVida
