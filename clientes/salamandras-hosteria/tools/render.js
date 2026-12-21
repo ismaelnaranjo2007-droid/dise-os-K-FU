@@ -30,6 +30,10 @@ const sep = (a, b) => Math.hypot(Math.max(0, Math.max(a.x1, b.x1) - Math.min(a.x
     const piezas = await p.$$eval('section.frame[id]', (ss) => ss.map((s) => {
       const o = s.getBoundingClientRect();
       const bloques = [...s.querySelectorAll('.bloque')].map((e) => {
+        if (e.tagName === 'IMG') { // logos e imágenes: su caja real
+          const r = e.getBoundingClientRect();
+          return { nombre: e.dataset.nombre || 'imagen', x1: r.left - o.left, y1: r.top - o.top, x2: r.right - o.left, y2: r.bottom - o.top, tam: Infinity };
+        }
         // Mide la tinta del texto (nodos de texto), no las cajas de los contenedores.
         const textos = []; const w = document.createTreeWalker(e, NodeFilter.SHOW_TEXT);
         while (w.nextNode()) if (w.currentNode.textContent.trim()) textos.push(w.currentNode);
