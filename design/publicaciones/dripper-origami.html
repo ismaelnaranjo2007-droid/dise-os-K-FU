@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Kafu — Dripper tipo origami</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  /* Sistema "La hoja del barista" (DESIGN.md). Lo verifica design/tools/render-instagram.js. */
+  :root { --carbon: #2C303A; --blanco: #FFFFFF; --tinta: #2142C4; --suave: #6B6F78; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #d9d9d6; padding: 60px; font-family: Poppins, sans-serif; color: var(--carbon); }
+  .fila { display: flex; gap: 60px; margin-bottom: 60px; }
+  .frame { width: 1080px; height: 1350px; position: relative; overflow: hidden; flex: none; }
+  .logo svg { display: block; width: 100%; height: auto; }
+  .abs { position: absolute; }
+
+  /* Lámina de foto: título y línea en carbón sobre la madera, debajo del producto */
+  .foto-lam { background: var(--carbon); }
+  .foto-lam > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .foto-lam h1 { left: 108px; font: 600 88px/1.02 Poppins; letter-spacing: -0.03em; color: var(--carbon); }
+  .foto-lam p { left: 112px; font: 500 30px/1.35 Poppins; color: var(--carbon); }
+
+  /* Lámina de diseño */
+  .dis { background: var(--blanco); }
+  .dis .logo { left: 108px; bottom: 96px; width: 150px; }
+  .dis .accion { right: 108px; bottom: 104px; font: 500 26px/1 Poppins; text-align: right; }
+  .dis .accion b { color: var(--tinta); font-weight: 600; }
+  .dis .grande { left: 108px; top: 132px; font: 600 112px/0.98 Poppins; letter-spacing: -0.04em; }
+  .dis .grande em { font-style: normal; color: var(--tinta); }
+  .dis .apoyo { left: 108px; font: 400 32px/1.4 Poppins; color: var(--suave); max-width: 720px; }
+  .dis .apoyo b { font-weight: 500; color: var(--carbon); }
+  .dis .ficha { left: 108px; right: 108px; top: 520px; font: 400 30px/1 "Geist Mono"; }
+  .dis .ficha div { display: flex; justify-content: space-between; padding: 26px 0; border-top: 2px solid var(--carbon); }
+  .dis .ficha div:last-child { border-bottom: 2px solid var(--carbon); }
+  .dis .ficha span:first-child { color: var(--suave); }
+  .dis .remite { left: 108px; font: 500 30px/1.35 Poppins; color: var(--carbon); }
+</style>
+</head>
+<body>
+<!-- Carrusel del dripper tipo origami de cerámica (sistema de DESIGN.md). Sin precios.
+     Láminas de foto: título a 1118 px (80 px) y línea a 1250 px (28 px), igual que en regalo-segun-cafe. -->
+<div class="fila">
+
+  <!-- dripper-origami-10.jpg desplazada 150 px (55,6 %): los tres colores. -->
+  <section class="frame foto-lam" id="1-colores" data-producto="168,429,900,915">
+    <img src="../../brand/fotos/dripper-origami-10.jpg" alt="Tres drippers tipo origami de cerámica, azul, negro y rojo, sobre la mesa" style="object-position: center 55.6%;">
+    <h1 class="abs bloque" style="top:1118px; font-size:80px;">Dripper tipo origami</h1>
+    <p class="abs bloque" style="top:1250px; font-size:28px;">De cerámica, en negro, azul y rojo.</p>
+  </section>
+
+  <section class="frame dis" id="2-ficha">
+    <div class="abs bloque grande">Dripper<br>tipo <em>origami</em></div>
+    <div class="abs bloque ficha" data-nombre="ficha">
+      <div><span>Material</span><span>Cerámica</span></div>
+      <div><span>Colores</span><span>Negro, azul y rojo</span></div>
+      <div><span>Forma</span><span>Origami</span></div>
+      <div><span>Para</span><span>Café filtrado</span></div>
+    </div>
+    <p class="abs bloque remite" style="top:960px;">Precio y disponibilidad en nuestro catálogo.</p>
+    <div class="abs logo">{{LOGO_COMPLETO}}</div>
+    <p class="abs bloque accion">Pídelo por <b>WhatsApp</b></p>
+  </section>
+</div>
+
+<div class="fila">
+
+  <!-- dripper-origami-6.jpg desplazada 220 px (81,5 %): dripper rojo sobre el server. -->
+  <section class="frame foto-lam" id="3-server" data-producto="297,161,877,974">
+    <img src="../../brand/fotos/dripper-origami-6.jpg" alt="Dripper tipo origami rojo sobre un server de vidrio" style="object-position: center 81.5%;">
+    <h1 class="abs bloque" style="top:1118px; font-size:80px;">Sobre tu server</h1>
+    <p class="abs bloque" style="top:1250px; font-size:28px;">El server se vende por separado.</p>
+  </section>
+
+  <section class="frame dis" id="4-cierre">
+    <div class="abs bloque grande">¿Cuál es<br>tu <em>color</em>?</div>
+    <p class="abs bloque apoyo" style="top:420px;">Negro, azul o rojo. Míralos en nuestro catálogo.</p>
+    <p class="abs bloque apoyo" style="top:600px;"><b>Envío en 24 a 48 horas</b><br>a todo Ecuador. Pago por transferencia bancaria o con tarjeta de crédito.</p>
+    <div class="abs logo">{{LOGO_COMPLETO}}</div>
+    <p class="abs bloque accion">Escríbenos por <b>WhatsApp</b></p>
+  </section>
+</div>
+</body>
+</html>
