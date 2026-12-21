@@ -7,8 +7,8 @@ Láminas de foto con título a 1118 px (80 px) y línea a 1250 px (28 px), como 
 
 | # | Lámina | Contenido |
 |---|---|---|
-| 1 | Foto `dripper-origami-10` | "Dripper tipo origami" · De cerámica, en negro, azul y rojo. |
-| 2 | Foto `dripper-origami-6` | "Sobre tu server" · El server se vende por separado. |
+| 1 | Foto `dripper-origami-10` | "Colores disponibles" · Negro, azul y rojo. |
+| 2 | Foto `dripper-origami-6` | "Dripper tipo origami" · De cerámica. |
 | 3 | Diseño | "¿Cuál es tu color?" + catálogo + envío y pago + WhatsApp |
 
 Datos tomados del catálogo (sin precios). "Tipo origami" porque Origami es una marca.
