@@ -62,7 +62,8 @@
   .dis .linea-t .marca span { font: 400 24px/1.3 Poppins; }
 
   .arbol { position: absolute; inset: 0; width: 1080px; height: 1350px; }
-  .arbol polyline { fill: none; stroke: var(--tinta); stroke-width: 7; stroke-linejoin: round; stroke-linecap: round; }
+  .arbol polygon { fill: var(--tinta); stroke: var(--tinta); stroke-width: 7; stroke-linejoin: round; }
+  .arbol polyline { fill: none; stroke: var(--blanco); stroke-width: 7; stroke-linejoin: round; stroke-linecap: round; }
   .arbol line { stroke: var(--carbon); stroke-width: 14; }
   .iso { position: absolute; left: 490px; top: 150px; width: 100px; color: var(--carbon); }
   .iso svg { display: block; width: 100%; height: auto; }
@@ -71,12 +72,12 @@
 </style>
 </head>
 <body>
-<!-- Navidad, idea 2: el isotipo (dripper) arriba, sin modificar; de él sale un solo chorro en
-     azul tinta que zigzaguea abriéndose hasta formar un árbol. Lámina de diseño blanca. -->
+<!-- Navidad, idea 2: el isotipo (dripper) arriba, sin modificar; debajo, el árbol relleno en
+     azul tinta con el chorro en zigzag en blanco encima. Lámina de diseño blanca. -->
 <div class="fila">
   <section class="frame dis" id="1-navidad-gotas">
     <div class="iso">{{ISOTIPO}}</div>
-    <svg class="arbol" viewBox="0 0 1080 1350"><polyline points="540,262 510,322 600,382 450,442 660,502 390,562 720,622 330,682 750,682"/><line x1="540" y1="712" x2="540" y2="758"/></svg>
+    <svg class="arbol" viewBox="0 0 1080 1350"><polygon points="540,262 330,682 750,682"/><polyline points="540,318 570,374 482,430 626,486 426,542 682,598 370,654"/><line x1="540" y1="712" x2="540" y2="758"/></svg>
     <div class="abs bloque grande centro" style="top:850px; font-size:104px;">Feliz Navidad</div>
     <p class="abs bloque apoyo centro" style="top:1012px; max-width:none; color:var(--carbon);">Kafu les desea unas fiestas preparadas<br>gota a gota, como un buen café.</p>
     <div class="abs logo centrado">{{LOGO_COMPLETO}}</div>
