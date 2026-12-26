@@ -7,9 +7,9 @@ variante oscura. Sin precio. Render:
 | # | Lámina | Contenido |
 |---|---|---|
 | 1 | Foto `bascula-1` | "Balanza con temporizador" sobre la madera (contraste mediano 5:1) |
-| 2 | Diseño oscura | Tres líneas sin tabla: precisión de 1 g, incluye temporizador, funciona con baterías + catálogo + WhatsApp |
+| 2 | Diseño oscura | Tres líneas sin tabla: precisión de 0,1 g, incluye temporizador, funciona con baterías + catálogo + WhatsApp |
 
-Datos confirmados por la marca: temporizador, baterías, para principiantes, precisión 1 g.
+Datos confirmados por la marca: temporizador, baterías, para principiantes, precisión 0,1 g (corregido; antes se indicó 1 g).
 Capacidad máxima: sin confirmar (no se menciona).
 
 Listo para publicar: `producto-bascula-listo/`.
