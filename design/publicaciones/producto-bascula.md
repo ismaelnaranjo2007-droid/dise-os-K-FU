@@ -7,9 +7,9 @@ variante oscura. Sin precio. Render:
 | # | Lámina | Contenido |
 |---|---|---|
 | 1 | Foto `bascula-1` | "Báscula con temporizador" sobre la madera (contraste mediano 5:1) |
-| 2 | Diseño oscura | Ficha: precisión 1 g, temporizador, tara, baterías + catálogo + WhatsApp |
+| 2 | Diseño oscura | Tres líneas sin tabla: precisión de 1 g, incluye temporizador, funciona con baterías + catálogo + WhatsApp |
 
 Datos confirmados por la marca: temporizador, baterías, para principiantes, precisión 1 g.
-La tara se ve en el botón TARE de la foto. Capacidad máxima: sin confirmar (no se menciona).
+Capacidad máxima: sin confirmar (no se menciona).
 
 Listo para publicar: `producto-bascula-listo/`.
