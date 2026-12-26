@@ -1,4 +1,4 @@
-# Producto: báscula con temporizador
+# Producto: balanza con temporizador
 
 Carrusel de 2 láminas (`producto-bascula.html` → `producto-bascula/`). Lámina de diseño en la
 variante oscura. Sin precio. Render:
@@ -6,7 +6,7 @@ variante oscura. Sin precio. Render:
 
 | # | Lámina | Contenido |
 |---|---|---|
-| 1 | Foto `bascula-1` | "Báscula con temporizador" sobre la madera (contraste mediano 5:1) |
+| 1 | Foto `bascula-1` | "Balanza con temporizador" sobre la madera (contraste mediano 5:1) |
 | 2 | Diseño oscura | Tres líneas sin tabla: precisión de 1 g, incluye temporizador, funciona con baterías + catálogo + WhatsApp |
 
 Datos confirmados por la marca: temporizador, baterías, para principiantes, precisión 1 g.
