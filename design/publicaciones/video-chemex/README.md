@@ -1,0 +1,14 @@
+# Video: de la tetera a la Chemex
+
+Montaje vertical 1080 × 1920, 23,976 fps, unos 48 s, con sonido ambiente. Los videos crudos
+(C0284 a C0304) y los finales no están en el repositorio por su peso.
+
+- `color.py`: crea un LUT por clip (`luts/`). Iguala exposición y blancos usando la pared o la
+  madera como referencia y aplica a todos el mismo acabado: altas luces suaves, contraste leve
+  y saturación contenida en rojos y naranjas.
+- `montaje.py`: lista de cortes (clip, inicio, fin, velocidad, inicio del audio) y render por tramo.
+- `cuadros-de-referencia.txt`: clip y segundo del cuadro usado para calibrar el color.
+
+Para repetirlo, en una carpeta de trabajo con los crudos en `raw/`: extraer los cuadros de
+referencia a `k/<clip>_<segundo>.png` (540 × 960), crear `luts/`, `g/` y `seg/`, correr
+`color.py` y `montaje.py`, y unir `list.txt` con ffmpeg (`-f concat`).
