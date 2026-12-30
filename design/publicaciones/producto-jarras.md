@@ -9,5 +9,5 @@ Carrusel de 3 láminas (`producto-jarras.html` → `producto-jarras/`). Sin prec
 | 2 | Foto `2-jarra-grande` | Sin texto; se ven las medidas grabadas |
 | 3 | Diseño oscura | 350 ml · 600 ml · 900 ml + catálogo + WhatsApp |
 
-Las capacidades son la última marca grabada dentro de cada jarra (leídas en las fotos 33, 35 y 36).
+Capacidades confirmadas por la marca: 350, 600 y 900 ml. Listo para publicar.
 Material: por confirmar con la marca, no se menciona. Finales: `producto-jarras-listo/`.
