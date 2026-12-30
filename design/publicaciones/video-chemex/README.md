@@ -1,7 +1,7 @@
 # Video: de la tetera a la Chemex
 
-Montaje vertical 1080 × 1920, 23,976 fps, unos 48 s, con sonido ambiente. Los videos crudos
-(C0284 a C0304) y los finales no están en el repositorio por su peso.
+Montaje vertical 1080 × 1920, 23,976 fps, unos 60 s, con sonido ambiente. Los videos crudos
+(C0284 a C0307) y los finales no están en el repositorio por su peso.
 
 - `color.py`: crea un LUT por clip (`luts/`). Iguala exposición y blancos usando la pared o la
   madera como referencia y aplica a todos el mismo acabado: altas luces suaves, contraste leve
