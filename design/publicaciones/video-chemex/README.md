@@ -1,6 +1,6 @@
 # Video: de la tetera a la Chemex
 
-Montaje vertical 1080 × 1920, 23,976 fps, unos 60 s, con sonido ambiente. Los videos crudos
+Montaje vertical 1080 × 1920, 23,976 fps, unos 71 s, con sonido ambiente. Los videos crudos
 (C0284 a C0307) y los finales no están en el repositorio por su peso.
 
 - `color.py`: crea un LUT por clip (`luts/`). Iguala exposición y blancos usando la pared o la
@@ -15,4 +15,7 @@ Montaje vertical 1080 × 1920, 23,976 fps, unos 60 s, con sonido ambiente. Los v
 Para repetirlo, en una carpeta de trabajo con los crudos en `raw/`: extraer los cuadros de
 referencia a `k/<clip>_<segundo>.png` (540 × 960), crear `luts/`, `g/` y `seg/`, correr
 `color.py` y `montaje.py`, luego `fluidez.py`, y unir con ffmpeg (`-f concat`)
-`seg_f/00` a `12` y `seg/13` a `22`.
+`seg_f/00` a `11` y `seg/12` a `19`.
+
+Velocidad: todos los tramos van a velocidad normal (1x), salvo el drenado visto desde arriba
+(C0304, 11,6 a 26,6 s), que va a 5x. Es preferencia del cliente; no acelerar los demás.
