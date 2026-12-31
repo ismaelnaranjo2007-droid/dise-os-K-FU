@@ -24,7 +24,7 @@ def seg(a):
         if ph: s=round(s-1001/24000,4)
         assert fase(n,s)[0]==0,(n,s)
     paso=2 if dup else v
-    r=subprocess.Popen(['ffmpeg','-v','error','-threads','1','-ss',str(s),'-i',f'raw/C0{n}.MP4','-vf',f"select='not(mod(n,{paso}))',hqdn3d=1:1:3.2:4,scale=in_color_matrix=bt709:in_range=tv,format=gbrp16le,lut3d=luts/{n}.cube:interp=tetrahedral,format=bgr48le",'-fps_mode','passthrough','-f','rawvideo','-'],stdout=subprocess.PIPE,stderr=subprocess.DEVNULL)
+    r=subprocess.Popen(['ffmpeg','-v','error','-threads','1','-ss',str(s),'-i',f'raw/C0{n}.MP4','-vf',f"select='not(mod(n,{paso}))',hqdn3d=1:1:3.2:4,scale=in_color_matrix=bt709:in_range=tv,format=gbrp16le,lut3d=luts9/{n}.cube:interp=tetrahedral,format=bgr48le",'-fps_mode','passthrough','-f','rawvideo','-'],stdout=subprocess.PIPE,stderr=subprocess.DEVNULL)
     d=fr*1001/24000
     w=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr48le','-s',f'{W}x{H}','-r',F,'-i','-','-i',au,'-map','0:v','-map','1:a','-vf','scale=out_color_matrix=bt709:out_range=tv:sws_dither=ed,format=yuv420p,setparams=color_primaries=bt709:color_trc=bt709:colorspace=bt709','-af',f'atrim=0:{d},afade=t=out:st={d-.1}:d=0.1','-c:v','libx264','-threads','2','-preset','veryfast','-crf','11','-c:a','pcm_s16le',f'final/{i:02d}.mov'],stdin=subprocess.PIPE)
     def rd():

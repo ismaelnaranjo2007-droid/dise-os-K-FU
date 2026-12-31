@@ -11,6 +11,9 @@ Montaje vertical 1080 × 1920, 23,976 fps, unos 70 s, con sonido ambiente. Los v
   segundo; causa probable, obturación más lenta que 1/24). Quita las copias, crea el cuadro
   intermedio con flujo óptico, aplica el color y la nitidez, y deja los 20 tramos definitivos en
   `final/`. Va después de `montaje.py`, del que toma el audio y la duración.
+- `igualar.py` (con `med.py`): segunda pasada de color. Toma un cuadro de cada tramo (`u/00.png` a
+  `19.png`, 540 × 960, con el color de `color.py`), iguala las tomas de la tetera cerrada a C0293
+  y lleva la madera de las demás al mismo tono. Escribe `luts9/`, que usa `fluidez.py`.
 - `nitidez.py`: enfoque en dos radios con protección de grano y límite de halos.
 - `cuadros-de-referencia.txt`: clip y segundo del cuadro usado para calibrar el color.
 
