@@ -2,7 +2,7 @@ import subprocess,sys,json
 from concurrent.futures import ThreadPoolExecutor
 F='24000/1001'
 E=[# clip, ini, fin, velocidad, audio_ini
-('285',26.6,28.4,1,33),('286',5.0,7.4,1,5.0),('289',9.0,11.2,1,9.0),('290',.5,2.8,1,.5),
+('285',26.6,27.52,1,33),('286',5.0,7.4,1,5.0),('289',9.0,11.2,1,9.0),('290',.5,2.8,1,.5),
 ('291',8.3,14.8,1,8.3),('291',21.4,22.8,1,21.4),('292',1.6,3.6,1,1.6),('293',51,53.2,1,51),
 ('295',10.8,12.3,1,10.8),('296',4.0,6.6,1,4.0),('297',.9,3.3,1,.9),('298',4.6,9.4,1,4.6),
 ('300',1.7,6.5,1,1.7),('302',5.2,9.0,1,5.2),('303',.6,4.8,1,.6),('304',1.8,6.6,1,1.8),
@@ -15,3 +15,4 @@ def seg(a):
     subprocess.run(['ffmpeg','-v','error','-y','-ss',str(s),'-t',str(e-s+.3),'-i',f'raw/C0{n}.MP4',*A,'-filter_complex',f'[0:v]{vf}[v];[1:a]{af}[a]','-map','[v]','-map','[a]','-r',F,'-frames:v',str(fr),'-t',str(d),'-ac','2','-c:v','libx264','-threads','2','-preset','medium','-crf','15','-c:a','pcm_s16le',f'seg/{i:02d}.mov'],check=True)
     return fr
 with ThreadPoolExecutor(4) as x: fr=list(x.map(seg,enumerate(E)))
+open('list.txt','w').write(''.join(f"file 'seg/{i:02d}.mov'\n" for i in range(len(E))))
