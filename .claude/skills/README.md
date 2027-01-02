@@ -45,3 +45,11 @@ nextlevelbuilder/ui-ux-pro-max-skill (MIT). Las licencias MIT se copiaron como
 | Skill | Origen | Uso |
 |---|---|---|
 | impeccable | pbakaus/impeccable (Apache 2.0) | Dirección de diseño, crítica, auditoría y pulido de interfaces; usa `PRODUCT.md` y `DESIGN.md` |
+
+## Video
+| Skill | Origen | Uso |
+|---|---|---|
+| ffmpeg-skill | kajisho5/ffmpeg-skill 5.13.0 (MIT) | Cortar, unir, 9:16, textos, subtítulos, música, limpieza y volumen de audio, y revisión del archivo para Reels |
+
+Necesita su programa, que no está en el repositorio. En cada sesión nueva:
+`npm install -g ffmpeg-skill@5.13.0` (y `ffmpeg` instalado).
